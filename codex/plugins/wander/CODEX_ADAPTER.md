@@ -17,4 +17,4 @@
 
 MCP Skill 按 Codex 当前列出的 server 工具和参数执行。`.mcp.json` 提供连接地址、transport 和环境变量映射；服务账户授权和租户参数按服务文档填入 Codex。插件包只保存字段名，不保存用户密钥。
 
-完整的源组件分析、MCP 转换说明和验证步骤见[仓库首页 README](../../README.md)。
+完整的源组件分析、MCP 转换说明和验证步骤见[仓库首页 README](https://github.com/El-12stu/cursor-plugins-codex/blob/main/README.md)。
