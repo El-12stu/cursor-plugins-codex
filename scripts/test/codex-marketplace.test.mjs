@@ -46,7 +46,7 @@ test("HTTP MCP configuration is converted to Codex native format", () => {
   assert.deepEqual(server.env_http_headers, { "X-Api-Key": "DEMO_API_KEY" });
   assert.deepEqual(server.headers, { "X-Region": "us" });
   assert.equal(result.codex.mcpServers.streamable.type, "http");
-  assert.deepEqual(result.report.manualAuthReview, [
+  assert.deepEqual(result.report.cursorOAuthFields, [
     {
       plugin: "demo",
       server: "demo",
@@ -104,6 +104,11 @@ test("the generated marketplace accounts for every source entry", () => {
   assert.equal(
     result.marketplace.plugins.length,
     report.firstPartyCount + report.thirdPartyCount,
+  );
+  assert.equal(result.rootMarketplace.plugins.length, result.marketplace.plugins.length);
+  assert.equal(
+    result.rootMarketplace.plugins.find((plugin) => plugin.name === "pstack").source.path,
+    "./codex/plugins/pstack",
   );
 });
 

@@ -485,7 +485,7 @@ for (const signal of ["SIGINT", "SIGTERM"] satisfies NodeJS.Signals[]) {
     { timeout: 60_000 },
     () =>
       signalWhile(signal, () => ({
-        dir: gridCase(150),
+        dir: gridCase(300),
         reached: (parent) => {
           for (const f of fs.readdirSync(parent, { recursive: true, encoding: "utf8" }))
             if (

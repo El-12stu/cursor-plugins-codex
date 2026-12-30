@@ -22,5 +22,6 @@ When the user asks to configure subagents:
 5. Verify the resulting values and say that they apply to future subagent
    runs.
 
-If the current Codex surface cannot inspect or change these settings, explain
-the limit and leave configuration untouched.
+Use the setting controls exposed by the current Codex client. When the client
+does not edit the file directly, update `~/.codex/config.toml` with the chosen
+values, preserve existing settings, and verify the stored configuration.

@@ -1,7 +1,7 @@
 # Docs Canvas for Codex
 
-This generated package carries the source plugin's skills into the Codex marketplace.
+此插件包将源插件的 Skills 整理为 Codex marketplace 可安装的内容。
 
-Read [CODEX_ADAPTER.md](./CODEX_ADAPTER.md) before using a workflow that names Cursor-only tools or UI. Components outside the packaged skills and Codex MCP configuration are documented in the parent project's migration report.
+查看 [CODEX_ADAPTER.md](./CODEX_ADAPTER.md)，按其中的工具与路径映射使用插件工作流。
 
-Source plugin: `docs-canvas`
+源插件：`docs-canvas`

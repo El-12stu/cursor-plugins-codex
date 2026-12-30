@@ -12,7 +12,7 @@
     "test:pstack": "node --disable-warning=ExperimentalWarning --test pstack/skills/*/scripts/test/*.test.ts",
     "validate": "node scripts/validate-plugins.mjs",
     "check:harness": "node scripts/generate-pstack-harness-trees.mjs --check",
-    "check": "npm run check:generated && npm test && npm run validate && npm run check:harness"
+    "check": "npm run check:generated && npm test && npm run validate && npm run check:harness && npm run test:pstack"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

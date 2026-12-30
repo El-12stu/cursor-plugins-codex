@@ -1,6 +1,9 @@
 name: Validate plugins
 
 on:
+  push:
+    branches:
+      - main
   pull_request:
     paths:
       - ".cursor-plugin/marketplace.json"
@@ -10,12 +13,18 @@ on:
       - "pstack/**"
       - "harness/**"
       - "codex/**"
+      - "docs/**"
+      - "README.md"
+      - "package.json"
+      - "package-lock.json"
       - "scripts/**"
       - ".github/workflows/validate-plugins.yml"
 
 jobs:
   validate:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
 
@@ -23,20 +32,36 @@ jobs:
         with:
           node-version: 22
 
-      - name: Install dependencies
-        run: npm ci
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
 
-      - name: Validate plugin definitions
-        run: node scripts/validate-plugins.mjs
+      - name: Install TLC test runtime
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/tlaplus"
+          curl --fail --location --retry 3 \
+            https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar \
+            --output "$RUNNER_TEMP/tlaplus/tla2tools.jar"
+          echo "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  $RUNNER_TEMP/tlaplus/tla2tools.jar" \
+            | sha256sum --check
+          echo "TLA2TOOLS=$RUNNER_TEMP/tlaplus/tla2tools.jar" >> "$GITHUB_ENV"
 
-      - name: Test the new plugin auto-merge check
-        run: node --test scripts/test/*.test.mjs
+      - name: Install Lean test runtime
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/lean"
+          curl --fail --location --retry 3 \
+            https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.zip \
+            --output "$RUNNER_TEMP/lean/lean-4.34.1-linux.zip"
+          echo "3013aba02bb8bf31b1cf8c9d956d60fb95bb1c10920dfe91abcaa59cb461ddac  $RUNNER_TEMP/lean/lean-4.34.1-linux.zip" \
+            | sha256sum --check
+          unzip -q "$RUNNER_TEMP/lean/lean-4.34.1-linux.zip" -d "$RUNNER_TEMP/lean"
+          lean_bin="$(find "$RUNNER_TEMP/lean" -type f -path '*/bin/lean' -print -quit)"
+          lean_root="${lean_bin%/bin/lean}"
+          "$lean_bin" --version
+          echo "LEAN_SYSROOT=$lean_root" >> "$GITHUB_ENV"
 
-      - name: Check generated Codex marketplace
-        run: node scripts/generate-codex-marketplace.mjs --check
-
-      - name: Check generated pstack harness trees
-        run: node scripts/generate-pstack-harness-trees.mjs --check
-
-      - name: Test pstack skill scripts
-        run: node --disable-warning=ExperimentalWarning --test pstack/skills/*/scripts/test/*.test.ts
+      - name: Install dependencies and run the full suite
+        run: npm ci && npm run check

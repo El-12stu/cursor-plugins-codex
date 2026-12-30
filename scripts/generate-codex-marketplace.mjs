@@ -34,7 +34,7 @@ function onDisk(path) {
   };
 }
 
-function check(expected) {
+function check(expected, rootMarketplace) {
   const actualPaths = [
     ...walk(join(CODEX_ROOT, "plugins")),
     join(CODEX_ROOT, ".agents", "plugins", "marketplace.json"),
@@ -65,14 +65,30 @@ function check(expected) {
     return;
   }
 
+  const rootMarketplacePath = join(ROOT, ".agents", "plugins", "marketplace.json");
+  const expectedRootMarketplace = Buffer.from(
+    `${JSON.stringify(rootMarketplace, null, 2)}\n`,
+  );
+  if (
+    !existsSync(rootMarketplacePath) ||
+    !readFileSync(rootMarketplacePath).equals(expectedRootMarketplace)
+  ) {
+    console.log(".agents/plugins/marketplace.json");
+    console.log(
+      `Codex edition is out of date. Run \`${COMMAND}\` and review the generated report.`,
+    );
+    process.exitCode = 1;
+    return;
+  }
+
   console.log(
-    `Codex edition is current: ${expected.size} generated files, ${buildCodexEdition(ROOT).marketplace.plugins.length} plugins.`,
+    `Codex edition is current: ${expected.size + 1} generated files, ${rootMarketplace.plugins.length} plugins.`,
   );
 }
 
 const result = buildCodexEdition(ROOT);
 if (process.argv.includes("--check")) {
-  check(result.files);
+  check(result.files, result.rootMarketplace);
 } else {
   const generatedPlugins = join(CODEX_ROOT, "plugins");
   rmSync(generatedPlugins, { recursive: true, force: true });
@@ -82,6 +98,12 @@ if (process.argv.includes("--check")) {
     writeFileSync(path, bytes);
     chmodSync(path, mode);
   }
+  const rootMarketplacePath = join(ROOT, ".agents", "plugins", "marketplace.json");
+  mkdirSync(dirname(rootMarketplacePath), { recursive: true });
+  writeFileSync(
+    rootMarketplacePath,
+    `${JSON.stringify(result.rootMarketplace, null, 2)}\n`,
+  );
   console.log(
     `${result.marketplace.plugins.length} plugins generated; ${result.report.skippedCount} entries skipped for having no skills or MCP configuration.`,
   );

@@ -1206,7 +1206,7 @@
     "zoom",
     "zuvrel"
   ],
-  "manualAuthReview": [
+  "cursorOAuthFields": [
     {
       "plugin": "databricks-genie",
       "server": "databricks-genie",
@@ -1664,7 +1664,7 @@
   "thirdPartyCount": 591,
   "firstPartyCount": 17,
   "mcpPackageCount": 590,
-  "manualAuthReviewCount": 14,
+  "cursorOAuthServerCount": 14,
   "droppedCursorPlacementCount": 127,
   "requiredEnvVariableCount": 9,
   "envHeaderConfigurationCount": 9,

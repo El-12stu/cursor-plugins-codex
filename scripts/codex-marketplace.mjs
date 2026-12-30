@@ -114,7 +114,7 @@ function convertMcpServer(server, report, pluginName, serverName) {
 
   if (converted.auth) {
     details.removedCursorAuth = true;
-    report.manualAuthReview.push({
+    report.cursorOAuthFields.push({
       plugin: pluginName,
       server: serverName,
       fields: Object.keys(converted.auth).sort(),
@@ -199,7 +199,7 @@ export function convertMcpConfig(source, pluginName) {
   }
 
   const report = {
-    manualAuthReview: [],
+    cursorOAuthFields: [],
     droppedCursorPlacement: [],
     unsupportedEnvHeaders: [],
     unresolvedEndpoints: [],
@@ -256,11 +256,11 @@ function pluginReadme(entry, displayName, firstParty) {
   if (!firstParty) return undefined;
   return `# ${displayName} for Codex
 
-This generated package carries the source plugin's skills into the Codex marketplace.
+此插件包将源插件的 Skills 整理为 Codex marketplace 可安装的内容。
 
-Read [CODEX_ADAPTER.md](./CODEX_ADAPTER.md) before using a workflow that names Cursor-only tools or UI. Components outside the packaged skills and Codex MCP configuration are documented in the parent project's migration report.
+查看 [CODEX_ADAPTER.md](./CODEX_ADAPTER.md)，按其中的工具与路径映射使用插件工作流。
 
-Source plugin: \`${entry.source}\`
+源插件：\`${entry.source}\`
 `;
 }
 
@@ -331,7 +331,7 @@ function addPackage(files, root, entry, sourcePath, firstParty, report) {
       `${outputPath}/.mcp.json`,
       `${JSON.stringify(conversion.codex, null, 2)}\n`,
     );
-    report.manualAuthReview.push(...conversion.report.manualAuthReview);
+    report.cursorOAuthFields.push(...conversion.report.cursorOAuthFields);
     report.droppedCursorPlacement.push(...conversion.report.droppedCursorPlacement);
     report.unsupportedEnvHeaders.push(...conversion.report.unsupportedEnvHeaders);
     report.unresolvedEndpoints.push(...conversion.report.unresolvedEndpoints);
@@ -382,7 +382,7 @@ function applyOverrides(files, root) {
 
 function renderReport(report) {
   const unique = (items) => [...new Set(items)].sort();
-  report.manualAuthReview = report.manualAuthReview
+  report.cursorOAuthFields = report.cursorOAuthFields
     .filter((item, index, items) =>
       items.findIndex(
         (candidate) =>
@@ -422,7 +422,7 @@ export function buildCodexEdition(root) {
     firstPartyPackages: [],
     thirdPartyPackages: [],
     mcpPackages: [],
-    manualAuthReview: [],
+    cursorOAuthFields: [],
     droppedCursorPlacement: [],
     unsupportedEnvHeaders: [],
     unresolvedEndpoints: [],
@@ -467,11 +467,21 @@ export function buildCodexEdition(root) {
     },
     plugins,
   };
+  const rootMarketplace = {
+    ...marketplace,
+    plugins: plugins.map((plugin) => ({
+      ...plugin,
+      source: {
+        ...plugin.source,
+        path: `./codex/${plugin.source.path.slice(2)}`,
+      },
+    })),
+  };
   report.codexPluginCount = plugins.length;
   report.thirdPartyCount = report.thirdPartyPackages.length;
   report.firstPartyCount = report.firstPartyPackages.length;
   report.mcpPackageCount = report.mcpPackages.length;
-  report.manualAuthReviewCount = report.manualAuthReview.length;
+  report.cursorOAuthServerCount = report.cursorOAuthFields.length;
   report.droppedCursorPlacementCount = report.droppedCursorPlacement.length;
   report.requiredEnvVariableCount = report.requiredEnvVariables.length;
   report.envHeaderConfigurationCount = report.envHeaderConfigurations.length;
@@ -485,5 +495,5 @@ export function buildCodexEdition(root) {
     `${JSON.stringify(marketplace, null, 2)}\n`,
   );
   addText(files, "docs/portability-report.json", renderReport(report));
-  return { files, marketplace, report };
+  return { files, marketplace, rootMarketplace, report };
 }

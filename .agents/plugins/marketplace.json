@@ -1,0 +1,7304 @@
+{
+  "name": "cursor-plugins-codex",
+  "interface": {
+    "displayName": "Cursor Plugins for Codex"
+  },
+  "plugins": [
+    {
+      "name": "teaching",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/teaching"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "utilities"
+    },
+    {
+      "name": "continual-learning",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/continual-learning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "cursor-team-kit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cursor-team-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "thermos",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/thermos"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "create-plugin",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/create-plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "ralph-loop",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ralph-loop"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "agent-compatibility",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/agent-compatibility"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "cli-for-agent",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cli-for-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "pr-review-canvas",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pr-review-canvas"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "docs-canvas",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/docs-canvas"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "cursor-sdk",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cursor-sdk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "origin-apps",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/origin-apps"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "orchestrate",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/orchestrate"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "pstack",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pstack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "dyl-stack",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dyl-stack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "grok-voice",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/grok-voice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "advisor",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/advisor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "gmail",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gmail"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "google-drive",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-drive"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "google-calendar",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-calendar"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "google-docs",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-docs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "google-sheets",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-sheets"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "google-slides",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-slides"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "google-ads",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-ads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "google-analytics",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-analytics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "google-search-console",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-search-console"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "gong",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gong"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "salesforce",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/salesforce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "playwright",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/playwright"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "github",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/github"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ashby",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ashby"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "greenhouse",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/greenhouse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hubspot",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hubspot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "intercom",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/intercom"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "zoom",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/zoom"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "x",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/x"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "clay",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/clay"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "circleback",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/circleback"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "docusign",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/docusign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "navan",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/navan"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "profound",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/profound"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "juicebox",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/juicebox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "outreach",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/outreach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "amplemarket",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/amplemarket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "klaviyo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/klaviyo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "customer-io",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/customer-io"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mailerlite",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mailerlite"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "brevo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/brevo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "typeform",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/typeform"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "jotform",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/jotform"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "semrush",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/semrush"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ahrefs",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ahrefs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "godaddy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/godaddy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "upwork",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/upwork"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "workable",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/workable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "brex",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/brex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "todoist",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/todoist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "calendly",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/calendly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "smartsheet",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/smartsheet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "wrike",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/wrike"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "coda",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/coda"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "guru",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/guru"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fireflies",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fireflies"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "otter",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/otter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fathom",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fathom"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "craft",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/craft"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mem",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mem"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "readwise",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/readwise"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "similarweb",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/similarweb"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "xero",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/xero"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "outlook",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/outlook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "outlook-calendar",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/outlook-calendar"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "onedrive",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/onedrive"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "sharepoint",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sharepoint"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "teams",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/teams"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "power-bi",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/power-bi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "finance",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/finance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "x-ads",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/x-ads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "meta-ads",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/meta-ads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "attio",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/attio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hunter",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hunter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "stable",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/stable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "gamma",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gamma"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "webull",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/webull"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sp-global",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sp-global"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "interactive-brokers",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/interactive-brokers"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "meltwater",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/meltwater"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "daloopa",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/daloopa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pitchbook",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pitchbook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "excalidraw",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/excalidraw"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "google-cloud-bigquery",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/google-cloud-bigquery"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "statsig",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/statsig"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "robinhood",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/robinhood"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "coinbase",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/coinbase"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "etoro-trading",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/etoro-trading"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "x-money",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/x-money"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "shopify-store",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/shopify-store"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tinyfish",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tinyfish"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "beehiiv",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/beehiiv"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "trello",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/trello"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "buffer",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/buffer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "plaud",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/plaud"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "posthog-mcp",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/posthog-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "quickbooks-online",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/quickbooks-online"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "finance-and-legal"
+    },
+    {
+      "name": "square",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/square"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tailscale",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tailscale"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "highlevel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/highlevel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "finary",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/finary"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tiktok-for-business",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tiktok-for-business"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "gusto",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gusto"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "gopuff",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gopuff"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "databricks-genie",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/databricks-genie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lark",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lark"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lark-base",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lark-base"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "feishu",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/feishu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "vanta",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/vanta"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ringcentral-phone",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ringcentral-phone"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ringcentral-chat",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ringcentral-chat"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "servicenow",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/servicenow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "rippling",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/rippling"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "onepay",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/onepay"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "questrade",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/questrade"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tesla",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tesla"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "uber-courier",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/uber-courier"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fitmetrics",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fitmetrics"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mixpanel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mixpanel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "metricool",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/metricool"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "eight-sleep",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/eight-sleep"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "netsuite",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/netsuite"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "front",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/front"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "paypal",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/paypal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "engine",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/engine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "squarespace",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/squarespace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "runta",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/runta"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hospitable",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hospitable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "close",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/close"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "factset",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/factset"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "redo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/redo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "strava",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/strava"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "expensify",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/expensify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "rillet",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/rillet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "item",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/item"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hq",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hq"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "createos",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/createos"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fiscal-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fiscal-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lmty",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lmty"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sabre-developer-hub",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sabre-developer-hub"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "freshbooks",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/freshbooks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "finance-and-legal"
+    },
+    {
+      "name": "campfire",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/campfire"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "finance-and-legal"
+    },
+    {
+      "name": "easyship",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/easyship"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "folk",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/folk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "shopback",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/shopback"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ploid",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ploid"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "reddit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/reddit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "apero",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/apero"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "bill",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/bill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "finance-and-legal"
+    },
+    {
+      "name": "publer",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/publer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "artlist",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/artlist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "capital-one-shopping",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/capital-one-shopping"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "scalable-capital",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/scalable-capital"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Integrations"
+    },
+    {
+      "name": "orion-sleep",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/orion-sleep"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "webex",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/webex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "esky",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/esky"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "newegg",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/newegg"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "vonage",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/vonage"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "wego",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/wego"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "binance",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/binance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "glassnode",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/glassnode"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "seatgeek",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/seatgeek"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "luxury-escapes",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/luxury-escapes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "wolfram",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/wolfram"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dewa",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dewa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "morpho",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/morpho"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "redocly",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/redocly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "airtasker",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/airtasker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tactiq",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tactiq"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "phrase",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/phrase"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "stack-overflow",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/stack-overflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "alchemy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/alchemy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "canny",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/canny"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "assemblyai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/assemblyai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "quantum-metric",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/quantum-metric"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "taskade",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/taskade"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "axiom",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/axiom"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "plivo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/plivo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pinata",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pinata"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "artificial-analysis",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/artificial-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "magic-hour",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/magic-hour"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pixverse",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pixverse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ipinfo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ipinfo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "deliverect",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/deliverect"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "paperform",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/paperform"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "raindrop",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/raindrop"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "rocketreach",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/rocketreach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pollo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pollo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tolstoy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tolstoy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fish-audio",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fish-audio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "gleap",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gleap"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "shipbook",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/shipbook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "process-street",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/process-street"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "oobit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/oobit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tomba",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tomba"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fair-value-calculator",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fair-value-calculator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "emailit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/emailit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "formaloo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/formaloo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "templated",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/templated"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "redirhub",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/redirhub"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "convirza",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/convirza"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "leadspicker",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/leadspicker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "jepto",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/jepto"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "shortsintel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/shortsintel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "italic",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/italic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "evaboot",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/evaboot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "windsor-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/windsor-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "adplug",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/adplug"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "the-drive-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/the-drive-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "easypdf",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/easypdf"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "keboola",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/keboola"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "phare",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/phare"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "grain",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/grain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "facturadirecta",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/facturadirecta"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ambrook",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ambrook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "insertchat",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/insertchat"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "zarla",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/zarla"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dadan",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dadan"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "contextqa",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/contextqa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "subbly",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/subbly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mailslurp",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mailslurp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "buzzfy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/buzzfy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "signal-house",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/signal-house"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "linqsender",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/linqsender"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "submagic",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/submagic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "creative-claw",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/creative-claw"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "paidsync",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/paidsync"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dealmachine",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dealmachine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "relay",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/relay"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pylon",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pylon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "beacons",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/beacons"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "parcellab",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/parcellab"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "anydo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/anydo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "leadpages",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/leadpages"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "reap",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/reap"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "raygun",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/raygun"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "takeprofit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/takeprofit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "officina",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/officina"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "buildy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/buildy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "reachkit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/reachkit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "getimg",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/getimg"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "bilance",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/bilance"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "apogee",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/apogee"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "cobl",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cobl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "loot",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/loot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "smartlead",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/smartlead"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "whatsable",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/whatsable"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "acquisity",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/acquisity"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "premierecopilot",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/premierecopilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "planoly",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/planoly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "parloa",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/parloa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "zendesk",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/zendesk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "crimson-health",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/crimson-health"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "prosocial",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/prosocial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "usercall",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/usercall"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "twelfth",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/twelfth"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fyn",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fyn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sitewarming",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sitewarming"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "veriacta",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/veriacta"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "spiderlook",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/spiderlook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lufthaven",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lufthaven"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "planewx",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/planewx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "repslog",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/repslog"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "publora",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/publora"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fitnito",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fitnito"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "juicer",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/juicer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "masonry",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/masonry"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "instafill",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/instafill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "perigon",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/perigon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "leanscaper",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/leanscaper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "17track",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/17track"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "receiptor-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/receiptor-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ppc-io",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ppc-io"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tripsy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tripsy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "proofsource",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/proofsource"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sleek",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sleek"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "gloriads",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gloriads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "jet",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/jet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "trendwidget",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/trendwidget"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "connecteam",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/connecteam"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ordalie",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ordalie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "checkmyads",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/checkmyads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hexby",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hexby"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dotsy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dotsy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "leapio",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/leapio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "humetric",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/humetric"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "simpledock",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/simpledock"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "eclincher",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/eclincher"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "minds",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/minds"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "aiapply",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/aiapply"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "snippet",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/snippet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "oneup",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/oneup"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "rho",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/rho"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "helpdesky",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/helpdesky"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "revensi",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/revensi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "agentmash",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/agentmash"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "memoket",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/memoket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "daydream",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/daydream"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "section-store",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/section-store"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "morel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/morel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "nonito",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/nonito"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "noticed",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/noticed"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "versatly",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/versatly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sota2",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sota2"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "asinrating",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/asinrating"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "grocerypulse",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/grocerypulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "salsmart",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/salsmart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "podtyper",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/podtyper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "runneth",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/runneth"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "polymarket",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/polymarket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "nansen",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/nansen"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "snaplii",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/snaplii"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "agentline",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/agentline"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "askedith",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/askedith"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "nubank",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/nubank"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mailchimp",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mailchimp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "onenote",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/onenote"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "ajel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ajel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "find-your-great",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/find-your-great"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "productboard",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/productboard"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "spiking",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/spiking"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "leadconnector",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/leadconnector"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "3gpp-scout",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/3gpp-scout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "shiftbrook",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/shiftbrook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "moneycoach",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/moneycoach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "memoring",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/memoring"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "everyn",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/everyn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "blotato",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/blotato"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "wander",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/wander"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "molecular-pour",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/molecular-pour"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "releve-de-compte",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/releve-de-compte"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "guruwalk",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/guruwalk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "howbridge",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/howbridge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ditty-cards",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ditty-cards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "growpulse",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/growpulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "suncani-hvar",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/suncani-hvar"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "desert-luxury-estates",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/desert-luxury-estates"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "expandeo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/expandeo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fastexpert",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fastexpert"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "brain-memory",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/brain-memory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "secondinbox",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/secondinbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "affogato-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/affogato-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tovel-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tovel-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "clappie",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/clappie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "filify",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/filify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "expedia",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/expedia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "opendoor",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/opendoor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "bigcommerce",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/bigcommerce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "y-combinator",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/y-combinator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "boom-pay",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/boom-pay"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "chartd",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/chartd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "cheapestinindia",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cheapestinindia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "codekagu",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/codekagu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "convoke",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/convoke"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "emma",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/emma"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "flinger",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/flinger"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "gestaoclick",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/gestaoclick"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hotelprice",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hotelprice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "liftplan",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/liftplan"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mindmention",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mindmention"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "open-academy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/open-academy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "realanalytica",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/realanalytica"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "stealthcrx",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/stealthcrx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "surrounders",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/surrounders"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tenured",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tenured"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "traveldeals",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/traveldeals"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "upsmith",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/upsmith"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "wonder-film",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/wonder-film"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "wren",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/wren"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tally",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tally"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "luma",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/luma"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "walmart",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/walmart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "postcue",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/postcue"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sinea",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sinea"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "chat613",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/chat613"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "blogr",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/blogr"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mapdove",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mapdove"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "is-halal",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/is-halal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "teleion-labs",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/teleion-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "projekt",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/projekt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "qa-army",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/qa-army"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pudgy-pms",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pudgy-pms"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "halfway",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/halfway"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "empyrean",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/empyrean"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "shopfront",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/shopfront"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "teledirectmd",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/teledirectmd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "compabase",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/compabase"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fitbest",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fitbest"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "qadvo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/qadvo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "customergpt",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/customergpt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "manio",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/manio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "strokes",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/strokes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "clarifo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/clarifo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dashlink",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dashlink"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "kaizer",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/kaizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "koalafix",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/koalafix"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "plunko",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/plunko"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "readyroo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/readyroo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "reelsbuilder",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/reelsbuilder"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sandbox-co",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sandbox-co"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "zuvrel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/zuvrel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mitti",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mitti"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "admoji",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/admoji"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "opentracks",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/opentracks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "armorial",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/armorial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "assignpoint",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/assignpoint"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "befit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/befit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "bitget",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/bitget"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "career-adapter",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/career-adapter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "covanic",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/covanic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "domoai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/domoai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "evpick",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/evpick"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "faceless-video",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/faceless-video"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "finimpulse",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/finimpulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "floor-os",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/floor-os"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fluxnote",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fluxnote"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "forminit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/forminit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "friday-studio",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/friday-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "generaldash",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/generaldash"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "manner",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/manner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mapsocket",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mapsocket"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mawsool",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mawsool"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mesh",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mesh"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "muzekit",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/muzekit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neetocal",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neetocal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neetochat",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neetochat"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neetodesk",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neetodesk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neetoform",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neetoform"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neetoinvoice",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neetoinvoice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neetokb",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neetokb"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neetorecord",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neetorecord"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "nolang",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/nolang"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "oliveturn",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/oliveturn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "oltia",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/oltia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "onarrival",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/onarrival"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "owlixi",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/owlixi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "perfectweek",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/perfectweek"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "prpal",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/prpal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pulsy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pulsy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "quickbooks-desktop-via-conductor",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/quickbooks-desktop-via-conductor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "raspberry-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/raspberry-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "seepm",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/seepm"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "seline",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/seline"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "supered",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/supered"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "talkmemo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/talkmemo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "the-logging-app",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/the-logging-app"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "toneclone",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/toneclone"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "twenty",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/twenty"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "vinc",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/vinc"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "while-you-talk",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/while-you-talk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "freee",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/freee"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "elioplus",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/elioplus"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "poppin",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/poppin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "everything-marketplaces",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/everything-marketplaces"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "streams",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/streams"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "goodspace",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/goodspace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dover",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dover"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "oslo-explore",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/oslo-explore"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "denkbot",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/denkbot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hypewave",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hypewave"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "vitalsentinel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/vitalsentinel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ppl",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ppl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "jakssem",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/jakssem"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dearcfo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dearcfo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "davinci-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/davinci-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "badonion",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/badonion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "foliyo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/foliyo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "bitly",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/bitly"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "nimbata",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/nimbata"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "importyeti",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/importyeti"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "todev",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/todev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "alfredcamera",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/alfredcamera"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hermetiq",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hermetiq"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "artisthub24",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/artisthub24"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "vinify",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/vinify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "twelve-data",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/twelve-data"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "arfiti",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/arfiti"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "stocktwits",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/stocktwits"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "reland",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/reland"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "voyage-labs",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/voyage-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "jobflurry",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/jobflurry"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lightreel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lightreel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lawengine",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lawengine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "beagle-401k",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/beagle-401k"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "parrotnotes",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/parrotnotes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "trafficor",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/trafficor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "cleri",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cleri"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "apitally",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/apitally"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "stratosphere-diagrams",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/stratosphere-diagrams"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "clickmassa",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/clickmassa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "maxrewards",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/maxrewards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "impulso-pro",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/impulso-pro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "superset",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/superset"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "scalepilot",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/scalepilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "peasy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/peasy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "toku",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/toku"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "trabajos-online",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/trabajos-online"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "estatereimagine",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/estatereimagine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "hardly-vacant",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/hardly-vacant"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "data4ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/data4ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "cs2-pulse",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cs2-pulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tiro",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tiro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lido-edu",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lido-edu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "okrs-tool",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/okrs-tool"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "blueprint-by-sourcy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/blueprint-by-sourcy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sitework-by-sourcy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sitework-by-sourcy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "quillshield",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/quillshield"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sit-connect",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sit-connect"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tradic",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tradic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "bots-incorporated",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/bots-incorporated"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "my-nexttrain",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/my-nexttrain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "clave",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/clave"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "torim",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/torim"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "clipy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/clipy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "platform-executive",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/platform-executive"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "primed-systems",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/primed-systems"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pierce",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pierce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "querybear",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/querybear"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "cinebody",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/cinebody"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "trellodial",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/trellodial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "heritage-passport",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/heritage-passport"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "guestar",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/guestar"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "nene-media",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/nene-media"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "astorie",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/astorie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "zolt-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/zolt-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "contentgrove",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/contentgrove"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "green-room",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/green-room"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "exhibitview",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/exhibitview"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "havetml",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/havetml"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tradechain",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tradechain"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sensya",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sensya"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "moldraw",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/moldraw"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "yito-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/yito-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "depthcarve",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/depthcarve"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "agile-growth-labs",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/agile-growth-labs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "spellingjoy",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/spellingjoy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mytripdude",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mytripdude"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "peakai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/peakai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "kcalamari",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/kcalamari"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "plumbers-with-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/plumbers-with-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "get-carvis",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/get-carvis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fun-factory",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fun-factory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "grantdata",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/grantdata"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "coinbeacon",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/coinbeacon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mini-course-generator",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mini-course-generator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "ganttmaster",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/ganttmaster"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "totem-vc",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/totem-vc"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "take",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/take"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "brightturn",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/brightturn"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "skilllr",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/skilllr"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sakura-seats",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sakura-seats"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "auction-scout",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/auction-scout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "goony",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/goony"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "weddingkart",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/weddingkart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "synch",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/synch"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "easyregistry",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/easyregistry"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "adrenalinelist",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/adrenalinelist"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "terrads",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/terrads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "lifttrack",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/lifttrack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "dx",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/dx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mydomainer",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mydomainer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "kira-ai",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/kira-ai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "pikzels",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/pikzels"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "neatrip",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/neatrip"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "smb-listings",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/smb-listings"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "planpadel",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/planpadel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "helpcenter-io",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/helpcenter-io"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "wabee",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/wabee"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "3dstudio",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/3dstudio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "fire-your-coach",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/fire-your-coach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "mirame",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/mirame"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "enterpret",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/enterpret"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "labcanvas",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/labcanvas"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "the-engine",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/the-engine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "surfnerd",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/surfnerd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sally-by-norscout",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sally-by-norscout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "frightmaps",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/frightmaps"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "prologue",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/prologue"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "noise",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/noise"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "policyseed",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/policyseed"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "biking-network",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/biking-network"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "installments-com",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/installments-com"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "crewforce",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/crewforce"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "contentscout",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/contentscout"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "genmagic",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/genmagic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "realorscam",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/realorscam"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "rrsource",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/rrsource"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "sparkle",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/sparkle"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "jupiter",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/jupiter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "carat-hunter",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/carat-hunter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "bonez",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/bonez"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "panta",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/panta"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "vizi",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/vizi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "tradepick4u",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/tradepick4u"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "a-versus-b",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/a-versus-b"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "katana-cloud-inventory",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/katana-cloud-inventory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "jinu",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/jinu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "net-zero-insights",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/net-zero-insights"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "integrations"
+    },
+    {
+      "name": "scite",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/scite"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "research"
+    },
+    {
+      "name": "listenbox",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/listenbox"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    },
+    {
+      "name": "employment-fyi",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/employment-fyi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "finance-and-legal"
+    }
+  ]
+}
