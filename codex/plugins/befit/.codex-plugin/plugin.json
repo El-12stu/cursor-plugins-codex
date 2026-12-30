@@ -1,0 +1,26 @@
+{
+  "name": "befit",
+  "version": "1.0.0",
+  "description": "Create personalized workouts and training plans, save them to the Befit app, and ask about your training history, progress, personal records and weekly muscle volume. Requires a Befit account.",
+  "interface": {
+    "displayName": "Befit",
+    "shortDescription": "Create personalized workouts and training plans, save them to the Befit app, and ask about your training history, progre",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://appbefit.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "befit",
+    "fitness",
+    "workouts",
+    "training",
+    "health",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

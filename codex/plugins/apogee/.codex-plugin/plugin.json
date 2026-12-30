@@ -1,0 +1,30 @@
+{
+  "name": "apogee",
+  "version": "1.0.0",
+  "description": "Bulk-launch, manage, and analyze ads across many Meta, TikTok, and Snapchat ad accounts with Apogee.",
+  "interface": {
+    "displayName": "Apogee",
+    "shortDescription": "Bulk-launch, manage, and analyze ads across many Meta, TikTok, and Snapchat ad accounts with Apogee.",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.apogee.ad/developers/mcp/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "apogee",
+    "ads",
+    "bulk ad launcher",
+    "meta ads",
+    "facebook ads",
+    "tiktok ads",
+    "snapchat ads",
+    "agencies",
+    "performance marketing",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "fitnito",
+  "version": "1.0.0",
+  "description": "Gym software for independent gyms and studios. Run your schedule, members and bookings from chat.",
+  "interface": {
+    "displayName": "Fitnito",
+    "shortDescription": "Gym software for independent gyms and studios. Run your schedule, members and bookings from chat.",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://fitnito.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "fitnito",
+    "gym",
+    "fitness",
+    "studios",
+    "scheduling",
+    "bookings",
+    "members",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

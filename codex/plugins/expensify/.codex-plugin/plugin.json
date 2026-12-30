@@ -1,0 +1,28 @@
+{
+  "name": "expensify",
+  "version": "1.0.0",
+  "description": "Connect your Expensify account so Grok can search your expenses, reports, receipts, and invoices to answer questions about your spending. You'll share the Expensify data your account can already see. Access is read-only, and you can revoke it anytime.",
+  "interface": {
+    "displayName": "Expensify",
+    "shortDescription": "Connect your Expensify account so Grok can search your expenses, reports, receipts, and invoices to answer questions abo",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://use.expensify.com/blog/expensify-mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "expensify",
+    "expenses",
+    "expense reports",
+    "receipts",
+    "invoices",
+    "reimbursements",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

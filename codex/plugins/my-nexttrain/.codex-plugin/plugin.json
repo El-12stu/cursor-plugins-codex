@@ -1,0 +1,26 @@
+{
+  "name": "my-nexttrain",
+  "version": "1.0.0",
+  "description": "Find the next train, subway, or bus you can actually catch across major U.S. cities (NYC, NJ, Boston, Philly, DC, Chicago, Denver, SF Bay Area, and LA). Accounts for live delays, cancellations, transfers, and your walk or drive to the station - so you always know when to head out the door.",
+  "interface": {
+    "displayName": "My NextTrain",
+    "shortDescription": "Find the next train, subway, or bus you can actually catch across major U.S. cities (NYC, NJ, Boston, Philly, DC, Chicag",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mynexttrain.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "my-nexttrain",
+    "transit",
+    "trains",
+    "subway",
+    "bus",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

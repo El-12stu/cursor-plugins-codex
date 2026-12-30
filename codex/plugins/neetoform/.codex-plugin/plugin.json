@@ -1,0 +1,26 @@
+{
+  "name": "neetoform",
+  "version": "1.0.0",
+  "description": "Ask questions about your forms, analyze submissions in plain language, and build new forms by asking your AI assistant.",
+  "interface": {
+    "displayName": "NeetoForm",
+    "shortDescription": "Ask questions about your forms, analyze submissions in plain language, and build new forms by asking your AI assistant.",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.neeto.com/neetoform/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "neetoform",
+    "neeto",
+    "forms",
+    "surveys",
+    "submissions",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

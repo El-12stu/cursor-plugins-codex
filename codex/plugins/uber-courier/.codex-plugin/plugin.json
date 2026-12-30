@@ -1,0 +1,25 @@
+{
+  "name": "uber-courier",
+  "version": "1.0.0",
+  "description": "Get a price, book, track, and cancel a package delivery on your Uber account.",
+  "interface": {
+    "displayName": "Uber Courier",
+    "shortDescription": "Get a price, book, track, and cancel a package delivery on your Uber account.",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/third_party/uber-courier",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "uber",
+    "uber courier",
+    "courier",
+    "delivery",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

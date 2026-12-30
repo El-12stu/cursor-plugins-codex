@@ -1,0 +1,26 @@
+{
+  "name": "heritage-passport",
+  "version": "1.0.0",
+  "description": "Your family history could be the key to a second passport. Tell us where your family came from, as far back as you know. Heritage Passport checks your family against official government rules for 42 countries, then shows you where you stand and what to do next. Ready to claim it? We prepare your record requests and citizenship application, and your forms arrive at your door printed and filled in, ready to sign and mail. Discover what you may be entitled to. Results are preliminary and aren't legal advice.",
+  "interface": {
+    "displayName": "Heritage Passport",
+    "shortDescription": "Your family history could be the key to a second passport. Tell us where your family came from, as far back as you know.",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.heritagepassport.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "heritage-passport",
+    "citizenship",
+    "ancestry",
+    "genealogy",
+    "second-passport",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

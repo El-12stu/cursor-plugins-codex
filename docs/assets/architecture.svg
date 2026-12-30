@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+  <title id="title">Cursor Plugins for Codex 架构图</title>
+  <desc id="desc">Cursor 插件源目录经过生成器和 Codex 适配后，产出 Codex marketplace、插件包和移植报告，再由 Codex CLI 安装和运行。</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#142033" flood-opacity=".08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#64748b"/>
+    </marker>
+    <marker id="green-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#18866b"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #17212b; }
+      .muted { fill: #637181; }
+      .tiny { font-size: 16px; }
+      .small { font-size: 18px; }
+      .body { font-size: 21px; }
+      .heading { font-size: 26px; font-weight: 700; }
+      .card { fill: #fff; stroke: #dbe3e9; stroke-width: 1.5; rx: 18; filter: url(#shadow); }
+      .tag { font-size: 15px; font-weight: 700; }
+      .line { fill: none; stroke: #8794a2; stroke-width: 2.5; marker-end: url(#arrow); }
+      .green-line { fill: none; stroke: #18866b; stroke-width: 3; marker-end: url(#green-arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="960" fill="#f5f7f8"/>
+  <text x="74" y="92" font-size="17" font-weight="700" fill="#18866b">PROJECT MAP</text>
+  <text x="74" y="142" font-size="40" font-weight="750">从 Cursor 插件目录，到 Codex 可安装包</text>
+  <text x="74" y="181" class="body muted">源文件保留在原处；转换逻辑、宿主差异和生成结果各有明确位置。</text>
+
+  <rect x="72" y="236" width="350" height="452" class="card"/>
+  <rect x="96" y="260" width="114" height="30" rx="15" fill="#e8f4ef"/>
+  <text x="153" y="281" class="tag" text-anchor="middle" fill="#18745e">SOURCE</text>
+  <text x="98" y="334" class="heading">Cursor 插件源目录</text>
+  <text x="98" y="374" class="small muted">.cursor-plugin/marketplace.json</text>
+  <rect x="98" y="402" width="292" height="89" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
+  <text x="118" y="437" class="body" font-weight="700">第一方插件</text>
+  <text x="118" y="466" class="small muted">skills · agents · rules · hooks</text>
+  <rect x="98" y="510" width="292" height="89" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
+  <text x="118" y="545" class="body" font-weight="700">third_party 插件</text>
+  <text x="118" y="574" class="small muted">README · LICENSE · MCP · skills</text>
+  <text x="98" y="644" class="small muted">当前清单：618 项</text>
+
+  <path d="M430 464H492" class="line"/>
+
+  <rect x="504" y="236" width="360" height="452" class="card"/>
+  <rect x="528" y="260" width="126" height="30" rx="15" fill="#fff1da"/>
+  <text x="591" y="281" class="tag" text-anchor="middle" fill="#996010">BUILD</text>
+  <text x="530" y="334" class="heading">生成与宿主适配</text>
+  <rect x="530" y="370" width="308" height="75" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
+  <text x="550" y="402" class="body" font-weight="700">generate-codex-marketplace</text>
+  <text x="550" y="429" class="tiny muted">读源清单，生成 Codex 包和 marketplace</text>
+  <rect x="530" y="462" width="147" height="88" rx="12" fill="#eef5fb" stroke="#d7e5f0"/>
+  <text x="550" y="495" class="small" font-weight="700">MCP 转换</text>
+  <text x="550" y="523" class="tiny muted">认证变量 · transport</text>
+  <rect x="691" y="462" width="147" height="88" rx="12" fill="#f2f0fa" stroke="#e0dcf0"/>
+  <text x="711" y="495" class="small" font-weight="700">Codex adapter</text>
+  <text x="711" y="523" class="tiny muted">宿主差异 · override</text>
+  <rect x="530" y="568" width="308" height="76" rx="12" fill="#eaf5f0" stroke="#cfe7dc"/>
+  <text x="550" y="600" class="small" font-weight="700" fill="#18745e">--check 与测试</text>
+  <text x="550" y="628" class="tiny muted">检查生成漂移和转换边界</text>
+
+  <path d="M872 464H934" class="green-line"/>
+
+  <rect x="946" y="236" width="350" height="452" class="card"/>
+  <rect x="970" y="260" width="105" height="30" rx="15" fill="#e8f4ef"/>
+  <text x="1022" y="281" class="tag" text-anchor="middle" fill="#18745e">OUTPUT</text>
+  <text x="972" y="334" class="heading">Codex marketplace</text>
+  <rect x="972" y="370" width="298" height="69" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
+  <text x="992" y="400" class="small" font-weight="700">.agents/plugins/marketplace.json</text>
+  <text x="992" y="425" class="tiny muted">Codex 插件目录索引</text>
+  <rect x="972" y="454" width="298" height="69" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
+  <text x="992" y="484" class="small" font-weight="700">plugins/&lt;name&gt;/</text>
+  <text x="992" y="509" class="tiny muted">manifest · skills · .mcp.json · adapter</text>
+  <rect x="972" y="538" width="298" height="69" rx="12" fill="#fff8eb" stroke="#efdfbd"/>
+  <text x="992" y="568" class="small" font-weight="700">portability-report.json</text>
+  <text x="992" y="593" class="tiny muted">认证复核 · endpoint · 跳过项</text>
+  <text x="972" y="652" class="small muted">当前生成：608 个包</text>
+
+  <path d="M1304 464H1365" class="green-line"/>
+
+  <rect x="1377" y="236" width="151" height="452" rx="18" fill="#15212c" filter="url(#shadow)"/>
+  <text x="1400" y="285" font-size="15" font-weight="700" fill="#8fd4bb">HOST</text>
+  <text x="1400" y="339" font-size="24" font-weight="700" fill="#fff">Codex</text>
+  <text x="1400" y="370" font-size="17" fill="#c4d0d8">CLI / 桌面端</text>
+  <path d="M1400 404H1504" stroke="#42515d"/>
+  <text x="1400" y="446" font-size="17" fill="#fff">marketplace</text>
+  <text x="1400" y="476" font-size="17" fill="#fff">安装单个插件</text>
+  <text x="1400" y="506" font-size="17" fill="#fff">加载 Skill / MCP</text>
+  <path d="M1400 536H1504" stroke="#42515d"/>
+  <text x="1400" y="580" font-size="16" fill="#8fd4bb">pstack</text>
+  <text x="1400" y="610" font-size="15" fill="#c4d0d8">本机已验证安装</text>
+
+  <rect x="72" y="738" width="1456" height="148" rx="18" fill="#fff" stroke="#dbe3e9"/>
+  <rect x="98" y="762" width="134" height="30" rx="15" fill="#eef5fb"/>
+  <text x="165" y="783" class="tag" text-anchor="middle" fill="#2c6284">RUNTIME</text>
+  <text x="98" y="830" class="body" font-weight="700">外部 MCP 服务</text>
+  <text x="98" y="860" class="small muted">工具和账号仍由服务端提供</text>
+  <path d="M404 822H526" class="line"/>
+  <rect x="542" y="770" width="330" height="104" rx="13" fill="#f7f9fa" stroke="#e1e7eb"/>
+  <text x="564" y="807" class="small" font-weight="700">安装包不携带用户 token</text>
+  <text x="564" y="840" class="tiny muted">环境变量名可保留；登录和权限需另行设置</text>
+  <path d="M890 822H1013" class="line"/>
+  <rect x="1029" y="770" width="465" height="104" rx="13" fill="#f7f9fa" stroke="#e1e7eb"/>
+  <text x="1051" y="807" class="small" font-weight="700">目录存在 ≠ 服务已连通</text>
+  <text x="1051" y="840" class="tiny muted">逐项检查 OAuth、工具列表、权限范围和实际调用</text>
+  <text x="1528" y="924" class="tiny muted" text-anchor="end">按当前工作区生成物整理 · 结构示意图</text>
+</svg>

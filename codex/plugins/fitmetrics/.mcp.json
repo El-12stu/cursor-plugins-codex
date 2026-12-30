@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fitmetrics": {
+      "type": "http",
+      "url": "https://app.fitmetrics.ai/mcp",
+      "bearer_token_env_var": "FITMETRICS_API_KEY"
+    }
+  }
+}

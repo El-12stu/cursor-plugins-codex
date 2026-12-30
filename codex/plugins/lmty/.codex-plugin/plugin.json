@@ -1,0 +1,34 @@
+{
+  "name": "lmty",
+  "version": "1.0.1",
+  "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public company, product, and person profiles, with their event calendars and connections.",
+  "interface": {
+    "displayName": "LMTY",
+    "shortDescription": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://lmty.com/market-analyst",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "lmty",
+    "competitive intelligence",
+    "competitor tracking",
+    "competitor monitoring",
+    "market research",
+    "market analyst",
+    "battlecards",
+    "positioning",
+    "pricing",
+    "social listening",
+    "share of voice",
+    "go-to-market",
+    "product marketing",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

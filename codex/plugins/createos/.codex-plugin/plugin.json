@@ -1,0 +1,33 @@
+{
+  "name": "createos",
+  "version": "1.0.0",
+  "description": "Deploy and manage projects, environments, deployments, domains, logs, cron jobs, security scans, templates, and sandboxes on NodeOps CreateOS.",
+  "interface": {
+    "displayName": "CreateOS",
+    "shortDescription": "Deploy and manage projects, environments, deployments, domains, logs, cron jobs, security scans, templates, and sandboxe",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://createos.sh/docs/API-MCP/MCP-Operations",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "createos",
+    "nodeops",
+    "deploy",
+    "deployment",
+    "hosting",
+    "paas",
+    "cloud",
+    "docker",
+    "sandbox",
+    "domains",
+    "logs",
+    "analytics",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

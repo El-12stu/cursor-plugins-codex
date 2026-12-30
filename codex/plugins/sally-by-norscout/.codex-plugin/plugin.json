@@ -1,0 +1,27 @@
+{
+  "name": "sally-by-norscout",
+  "version": "1.0.0",
+  "description": "Sally is an AI sales assistant for people who sell to companies in the Nordics. Ask who to contact today and why, and she answers from your own leads: what happened, when, and why it matters for what you sell. Search companies in Norway, Sweden, Denmark and Finland by industry, place or size, add them to your leads, get a brief before a call, and have the first email drafted in your voice. She never sends email: you review and send the draft from Sally. Buying signals and people cover Norway only. Needs a Sally account.",
+  "interface": {
+    "displayName": "Sally by NorScout",
+    "shortDescription": "Sally is an AI sales assistant for people who sell to companies in the Nordics. Ask who to contact today and why, and sh",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://sally.norscout.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "sally-by-norscout",
+    "sally",
+    "norscout",
+    "sales",
+    "leads",
+    "nordics",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

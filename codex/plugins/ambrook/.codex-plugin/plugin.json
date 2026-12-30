@@ -1,0 +1,32 @@
+{
+  "name": "ambrook",
+  "version": "1.0.0",
+  "description": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. Read-only.",
+  "interface": {
+    "displayName": "Ambrook",
+    "shortDescription": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help ar",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://ambrook.com/mcp-server",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "ambrook",
+    "accounting",
+    "bookkeeping",
+    "agriculture",
+    "farm finance",
+    "financial reports",
+    "profit and loss",
+    "balance sheet",
+    "invoices",
+    "bills",
+    "transactions",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

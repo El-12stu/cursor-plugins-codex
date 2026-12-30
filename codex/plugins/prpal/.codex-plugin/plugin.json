@@ -1,0 +1,26 @@
+{
+  "name": "prpal",
+  "version": "1.0.0",
+  "description": "PR Pal lets you check what you lifted last week, look up exercises and review saved routines. Suggest routine changes for approval in PR Pal on your iPhone.",
+  "interface": {
+    "displayName": "PR Pal",
+    "shortDescription": "PR Pal lets you check what you lifted last week, look up exercises and review saved routines. Suggest routine changes fo",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://prpal.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "prpal",
+    "fitness",
+    "workouts",
+    "strength",
+    "routines",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

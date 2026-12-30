@@ -1,0 +1,25 @@
+{
+  "name": "filify",
+  "version": "1.0.0",
+  "description": "Creators on Filify ask about their own campaigns in plain language: which ones they're approved on, their tracking links and discount codes, their gift cards and what the brief asks them to post. Read-only, and each creator sees only their own data.",
+  "interface": {
+    "displayName": "Filify",
+    "shortDescription": "Creators on Filify ask about their own campaigns in plain language: which ones they're approved on, their tracking links",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://filify.app",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "filify",
+    "creators",
+    "campaigns",
+    "affiliate",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

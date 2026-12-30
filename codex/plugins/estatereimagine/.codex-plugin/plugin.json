@@ -1,0 +1,23 @@
+{
+  "name": "estatereimagine",
+  "version": "1.0.0",
+  "description": "EstateReimagine lets agents manage listings, virtually stage empty rooms in nine interior styles, visualize renovations, enhance and score photos, and write listing descriptions.",
+  "interface": {
+    "displayName": "EstateReimagine",
+    "shortDescription": "EstateReimagine lets agents manage listings, virtually stage empty rooms in nine interior styles, visualize renovations,",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://estatereimagine.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "estatereimagine",
+    "mcp",
+    "integrations"
+  ],
+  "mcpServers": "./.mcp.json"
+}

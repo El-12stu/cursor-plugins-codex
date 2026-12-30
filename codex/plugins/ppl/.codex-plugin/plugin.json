@@ -1,0 +1,25 @@
+{
+  "name": "ppl",
+  "version": "1.0.0",
+  "description": "Make AI series and videos with your own characters on PPL (ppl.xyz).",
+  "interface": {
+    "displayName": "PPL",
+    "shortDescription": "Make AI series and videos with your own characters on PPL (ppl.xyz).",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://ppl.xyz",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "ppl",
+    "video",
+    "ai-series",
+    "characters",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

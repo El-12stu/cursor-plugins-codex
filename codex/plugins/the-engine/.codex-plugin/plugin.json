@@ -1,0 +1,27 @@
+{
+  "name": "the-engine",
+  "version": "1.0.0",
+  "description": "Make marketing videos, images and voiceovers from your chat. Describe what you want or share a video to remake, pick who appears and which voice speaks, and The Engine produces it in your account: UGC ads, product videos, presenter videos with your own avatar, remakes and edits. You see the price before any paid work starts, and nothing is made until you say yes.",
+  "interface": {
+    "displayName": "The Engine",
+    "shortDescription": "Make marketing videos, images and voiceovers from your chat. Describe what you want or share a video to remake, pick who",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://theengine.dev",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "the-engine",
+    "marketing-videos",
+    "video",
+    "images",
+    "voiceovers",
+    "avatar",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

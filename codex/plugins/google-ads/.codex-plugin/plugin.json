@@ -1,0 +1,27 @@
+{
+  "name": "google-ads",
+  "version": "1.0.0",
+  "description": "Report on campaigns, research keywords, and make previewed changes.",
+  "interface": {
+    "displayName": "Google Ads",
+    "shortDescription": "Report on campaigns, research keywords, and make previewed changes.",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/third_party/google-ads",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "ads",
+    "advertising",
+    "google",
+    "campaigns",
+    "keywords",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

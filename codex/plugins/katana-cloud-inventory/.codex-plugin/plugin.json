@@ -1,0 +1,25 @@
+{
+  "name": "katana-cloud-inventory",
+  "version": "1.0.0",
+  "description": "Bring your whole Katana account into Grok and run inventory, orders and production in plain language. Get the reports you’d otherwise build in a spreadsheet: true cost per order, what to reorder and when. Turn order emails, supplier quotes and photos of production sheets into orders. Set up products from your website and BOMs from drawings or CAD files. Make bulk changes, like a catalogue restructure, in one go. Sign in with your Katana account.",
+  "interface": {
+    "displayName": "Katana Cloud Inventory",
+    "shortDescription": "Bring your whole Katana account into Grok and run inventory, orders and production in plain language. Get the reports yo",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://katanamrp.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "katana",
+    "inventory",
+    "manufacturing",
+    "orders",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

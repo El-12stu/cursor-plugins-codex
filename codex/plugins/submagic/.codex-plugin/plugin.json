@@ -1,0 +1,30 @@
+{
+  "name": "submagic",
+  "version": "1.0.0",
+  "description": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic.",
+  "interface": {
+    "displayName": "Submagic",
+    "shortDescription": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post perfor",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.submagic.co",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "submagic",
+    "video editing",
+    "captions",
+    "ai video editor",
+    "short clips",
+    "magic clips",
+    "b-roll",
+    "social media",
+    "publishing",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

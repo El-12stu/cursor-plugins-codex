@@ -1,0 +1,26 @@
+{
+  "name": "onarrival",
+  "version": "1.0.0",
+  "description": "Ona by OnArrival compares live flights and hotel rooms for the same trip. Check group totals, baggage and cancellation terms, hold a fare or room, then pay securely on OnArrival.",
+  "interface": {
+    "displayName": "OnArrival",
+    "shortDescription": "Ona by OnArrival compares live flights and hotel rooms for the same trip. Check group totals, baggage and cancellation t",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.onarrival.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "onarrival",
+    "travel",
+    "flights",
+    "hotels",
+    "booking",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

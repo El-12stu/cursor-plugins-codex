@@ -1,0 +1,27 @@
+{
+  "name": "surfnerd",
+  "version": "1.0.0",
+  "description": "Surf forecasts in Grok. Ask Grok where and when to surf, and it finds spots, reads spot guides and checks hourly surf windows, waves, wind and tide for you.",
+  "interface": {
+    "displayName": "Surfnerd",
+    "shortDescription": "Surf forecasts in Grok. Ask Grok where and when to surf, and it finds spots, reads spot guides and checks hourly surf wi",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.surfnerd.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "surfnerd",
+    "surf",
+    "surf-forecasts",
+    "waves",
+    "wind",
+    "tide",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "pikzels",
+  "version": "1.0.0",
+  "description": "Create, edit, recreate, upscale, face-swap, and score YouTube thumbnails with saved Personas and Styles, generate channel-matched titles, and manage projects, repackages, and A/B test drafts in Pikzels.",
+  "interface": {
+    "displayName": "Pikzels",
+    "shortDescription": "Create, edit, recreate, upscale, face-swap, and score YouTube thumbnails with saved Personas and Styles, generate channe",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://pikzels.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "pikzels",
+    "youtube",
+    "thumbnails",
+    "titles",
+    "ab-testing",
+    "design",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

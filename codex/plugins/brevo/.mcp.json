@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "brevo": {
+      "type": "http",
+      "url": "https://mcp.brevo.com/v1/brevo/mcp",
+      "bearer_token_env_var": "BREVO_MCP_TOKEN"
+    }
+  }
+}

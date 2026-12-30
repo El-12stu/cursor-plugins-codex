@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gong": {
+      "url": "https://mcp.gong.io/mcp",
+      "type": "http"
+    }
+  }
+}

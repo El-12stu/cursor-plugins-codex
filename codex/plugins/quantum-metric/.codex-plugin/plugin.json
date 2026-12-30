@@ -1,0 +1,29 @@
+{
+  "name": "quantum-metric",
+  "version": "1.0.0",
+  "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric.",
+  "interface": {
+    "displayName": "Quantum Metric",
+    "shortDescription": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Met",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.quantummetric.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "quantum metric",
+    "analytics",
+    "session replay",
+    "funnels",
+    "dashboards",
+    "conversion",
+    "digital experience",
+    "errors",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

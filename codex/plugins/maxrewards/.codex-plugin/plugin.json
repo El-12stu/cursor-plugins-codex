@@ -1,0 +1,23 @@
+{
+  "name": "maxrewards",
+  "version": "1.0.0",
+  "description": "Connect your MaxRewards account to ask about your credit cards, spending by category, upcoming bills, expiring card-linked offers, statement credits, points value, and subscriptions. Read-only.",
+  "interface": {
+    "displayName": "MaxRewards",
+    "shortDescription": "Connect your MaxRewards account to ask about your credit cards, spending by category, upcoming bills, expiring card-link",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://maxrewards.com",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "maxrewards",
+    "mcp",
+    "integrations"
+  ],
+  "mcpServers": "./.mcp.json"
+}

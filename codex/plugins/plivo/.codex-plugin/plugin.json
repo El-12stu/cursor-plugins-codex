@@ -1,0 +1,30 @@
+{
+  "name": "plivo",
+  "version": "1.0.0",
+  "description": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo.",
+  "interface": {
+    "displayName": "Plivo",
+    "shortDescription": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mcp.plivo.com/",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "plivo",
+    "sms",
+    "whatsapp",
+    "voice",
+    "calls",
+    "phone numbers",
+    "messaging",
+    "10dlc",
+    "telephony",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

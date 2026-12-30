@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "salesforce": {
+      "type": "http",
+      "url": "${SALESFORCE_MCP_URL}",
+      "enabled": false
+    }
+  }
+}

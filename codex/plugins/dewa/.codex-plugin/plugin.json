@@ -1,0 +1,31 @@
+{
+  "name": "dewa",
+  "version": "1.0.0",
+  "description": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, and read news from Dubai Electricity and Water Authority.",
+  "interface": {
+    "displayName": "DEWA",
+    "shortDescription": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, an",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.dewa.gov.ae",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "dewa",
+    "dubai",
+    "electricity",
+    "water",
+    "utility",
+    "bills",
+    "ev charging",
+    "customer happiness centers",
+    "news",
+    "uae",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

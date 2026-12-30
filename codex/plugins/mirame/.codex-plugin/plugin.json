@@ -1,0 +1,27 @@
+{
+  "name": "mirame",
+  "version": "1.0.0",
+  "description": "Connect your real MiraMe wardrobe for personalized outfit recommendations, calendar outfit planning, color season styling, and smart packing lists.",
+  "interface": {
+    "displayName": "MiraMe",
+    "shortDescription": "Connect your real MiraMe wardrobe for personalized outfit recommendations, calendar outfit planning, color season stylin",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://mirame.style",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "mirame",
+    "wardrobe",
+    "outfits",
+    "styling",
+    "fashion",
+    "packing",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

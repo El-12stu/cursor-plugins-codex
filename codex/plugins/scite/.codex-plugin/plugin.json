@@ -1,0 +1,27 @@
+{
+  "name": "scite",
+  "version": "1.0.0",
+  "description": "Research, verify, and analyze peer-reviewed science at scale. Scite equips agents with Smart Citations (verbatim supporting, contrasting, and mentioning statements), retraction and editorial-notice checks, claim verification, hallucination-proof reference auditing, full-text reading, citation graphs, bibliometrics, Collections, alerts, and clean BibTeX/APA/RIS exports, plus ClinicalTrials.gov, patents, research grants, and FDA/MHRA drug and device databases.",
+  "interface": {
+    "displayName": "Scite",
+    "shortDescription": "Research, verify, and analyze peer-reviewed science at scale. Scite equips agents with Smart Citations (verbatim support",
+    "category": "research"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.scite.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "scite",
+    "research",
+    "citations",
+    "scientific-literature",
+    "bibliometrics",
+    "fact-checking",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

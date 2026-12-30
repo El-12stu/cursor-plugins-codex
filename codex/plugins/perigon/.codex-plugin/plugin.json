@@ -1,0 +1,27 @@
+{
+  "name": "perigon",
+  "version": "1.0.0",
+  "description": "Search, monitor, and analyze the world's news in real time.",
+  "interface": {
+    "displayName": "Perigon",
+    "shortDescription": "Search, monitor, and analyze the world's news in real time.",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://perigon.io",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "perigon",
+    "news",
+    "media-monitoring",
+    "journalists",
+    "sentiment",
+    "research",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

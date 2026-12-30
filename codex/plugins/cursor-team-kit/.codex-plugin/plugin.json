@@ -1,0 +1,26 @@
+{
+  "name": "cursor-team-kit",
+  "version": "1.2.0",
+  "description": "Internal team workflows for CI, code review, shipping, local automation, and verification.",
+  "interface": {
+    "displayName": "Cursor Team Kit",
+    "shortDescription": "Internal team workflows for CI, code review, shipping, local automation, and verification.",
+    "category": "developer-tools"
+  },
+  "author": {
+    "name": "Eric Zakariasson"
+  },
+  "homepage": "https://github.com/cursor/plugins",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "cursor-team-kit",
+    "ci",
+    "code-review",
+    "shipping",
+    "testing",
+    "verification",
+    "local-automation"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "prologue",
+  "version": "1.0.0",
+  "description": "Create and manage creative production from a chat. Sign in with your Prologue account to write scripts and briefs, turn a script into a storyboard, and generate images, video, music, voice-overs and sound effects. You can also search your media library and track or cancel generation jobs. Credits come from your Prologue account or your organization's wallet.",
+  "interface": {
+    "displayName": "Prologue",
+    "shortDescription": "Create and manage creative production from a chat. Sign in with your Prologue account to write scripts and briefs, turn ",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://prologue.ai",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "prologue",
+    "video",
+    "storyboard",
+    "images",
+    "music",
+    "voice-over",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

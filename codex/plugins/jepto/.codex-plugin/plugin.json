@@ -1,0 +1,31 @@
+{
+  "name": "jepto",
+  "version": "1.0.0",
+  "description": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaigns, and build reports in Jepto.",
+  "interface": {
+    "displayName": "Jepto",
+    "shortDescription": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaign",
+    "category": "integrations"
+  },
+  "author": {
+    "name": "Cursor",
+    "email": "plugins@cursor.com"
+  },
+  "homepage": "https://www.jepto.com/mcp",
+  "repository": "https://github.com/cursor/plugins",
+  "license": "MIT",
+  "keywords": [
+    "jepto",
+    "google ads",
+    "ga4",
+    "search console",
+    "meta ads",
+    "google business profile",
+    "marketing reports",
+    "kpis",
+    "budgets",
+    "agencies",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}
