@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" fill="#17212b" role="img" aria-labelledby="title desc">
   <title id="title">Cursor Plugins for Codex 架构图</title>
   <desc id="desc">Cursor 插件源目录经过生成器和 Codex 适配后，产出 Codex marketplace、插件包和移植报告，再由 Codex CLI 安装和运行。</desc>
   <defs>
@@ -12,7 +12,7 @@
       <path d="M0 0 10 5 0 10Z" fill="#18866b"/>
     </marker>
     <style>
-      text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #17212b; }
+      text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
       .muted { fill: #637181; }
       .tiny { font-size: 16px; }
       .small { font-size: 18px; }
@@ -51,13 +51,13 @@
   <text x="530" y="334" class="heading">生成与宿主适配</text>
   <rect x="530" y="370" width="308" height="75" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
   <text x="550" y="402" class="body" font-weight="700">generate-codex-marketplace</text>
-  <text x="550" y="429" class="tiny muted">读源清单，生成 Codex 包和 marketplace</text>
+  <text x="550" y="429" class="tiny muted">读取清单，生成插件和索引</text>
   <rect x="530" y="462" width="147" height="88" rx="12" fill="#eef5fb" stroke="#d7e5f0"/>
   <text x="550" y="495" class="small" font-weight="700">MCP 转换</text>
-  <text x="550" y="523" class="tiny muted">认证变量 · transport</text>
+  <text x="550" y="523" class="tiny muted">连接 · 认证</text>
   <rect x="691" y="462" width="147" height="88" rx="12" fill="#f2f0fa" stroke="#e0dcf0"/>
   <text x="711" y="495" class="small" font-weight="700">Codex adapter</text>
-  <text x="711" y="523" class="tiny muted">宿主差异 · override</text>
+  <text x="711" y="523" class="tiny muted">技能 · 运行方式</text>
   <rect x="530" y="568" width="308" height="76" rx="12" fill="#eaf5f0" stroke="#cfe7dc"/>
   <text x="550" y="600" class="small" font-weight="700" fill="#18745e">--check 与测试</text>
   <text x="550" y="628" class="tiny muted">检查生成漂移和转换边界</text>
@@ -69,7 +69,7 @@
   <text x="1022" y="281" class="tag" text-anchor="middle" fill="#18745e">OUTPUT</text>
   <text x="972" y="334" class="heading">Codex marketplace</text>
   <rect x="972" y="370" width="298" height="69" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
-  <text x="992" y="400" class="small" font-weight="700">.agents/plugins/marketplace.json</text>
+  <text x="992" y="400" class="tiny" font-weight="700">.agents/plugins/marketplace.json</text>
   <text x="992" y="425" class="tiny muted">Codex 插件目录索引</text>
   <rect x="972" y="454" width="298" height="69" rx="12" fill="#f7f9fa" stroke="#e1e7eb"/>
   <text x="992" y="484" class="small" font-weight="700">plugins/&lt;name&gt;/</text>

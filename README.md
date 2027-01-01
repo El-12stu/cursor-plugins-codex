@@ -14,7 +14,7 @@
 | 第三方插件 | 591 |
 | 可生成 MCP 配置的第三方插件 | 590 |
 | pstack 上游版本 | [查看当前版本](codex/pstack/upstream.json) |
-| pstack for Codex（0.15.51） | 62 个 Skill、22 份 playbook、24 条工程原则 |
+| pstack for Codex（本次移植的 `0.15.51`） | 62 个 Skill、22 份 playbook、24 条工程原则 |
 
 生成器保留可复用的 Skills、MCP 端点、环境变量声明和许可证，再按 Codex 的 manifest 与插件目录生成独立安装包。
 
@@ -97,6 +97,13 @@ Marketplace 是插件索引，manifest 描述包里的组件，Skill 提供工�
 
 这版从 [ScriptedAlchemy 的 Codex 移植](https://github.com/ScriptedAlchemy/pstack-codex) 出发，把它锁定的上游 `0.15.36` 升到 [`0.15.51`](codex/pstack/upstream.json)。保留从项目历史学习维护习惯的 `automate-maintainer` 和 `automate-team`，也带上新版的 `no-prose`、worker 交接说明、精简后的 `reflect`，以及支持 TLC 和 Lean 4 的 `statechart`。旧版 Orchestrate playbook 已随上游退役：多 PR 先用 Multi-phase plan 列清依赖，执行时再按顺序或并行推进。
 
+| 环节 | 沿用参考版的做法 | 这版做的工作 |
+| --- | --- | --- |
+| 入口 | 注册 Codex 原生 marketplace，再安装插件；用户显式调用 Skill | 支持本地检出和 GitHub 两种安装；文档和默认提示统一使用 Codex 实际注册的 `$pstack:技能名` |
+| 执行 | `poteto-mode` 按任务选 playbook；角色、实现和独立验收各有说明 | 用新版 playbook 和 `worker.md` 交接，在 Codex 里传递任务目标、可改范围、验收条件和结果 |
+| 交付 | 用 `gh` 跟踪 PR，按仓库状态审计 worktree | 保留独立的 PR 监看与验证；工作树审计读取 Codex 会话记录，区分仍在用的工作树和可清理项 |
+| 更新 | 参考版记录上游提交，可检查差异 | 只跟踪官方 `cursor/plugins` 的 `pstack/`；自动合并、验证、发布，并把已经发布的包装到本机 |
+
 ![在 Codex 中调用 pstack 的任务路由、分工和验收流程](docs/architecture/pstack-runtime.png)
 
 [查看 Mermaid 源文件](docs/architecture/pstack-runtime.mmd)
@@ -127,7 +134,7 @@ $pstack:poteto-mode 修复列表筛选后滚动位置跳回顶部的问题。
 
 [查看 Mermaid 源文件](docs/architecture/pstack-update.mmd)
 
-GitHub Actions 的 **Track pstack upstream** 每 5 分钟检查一次，也可以在 Actions 页手动运行。官方仓库由 Cursor 管理，我们用轮询发现变化；GitHub 排队、完整测试和本机轮询都会影响实际到达时间。Mac 睡眠或未登录时暂停本机检查，恢复后继续。
+GitHub Actions 的 **Track pstack upstream** 按 5 分钟间隔调度，也可以在 Actions 页手动运行。官方仓库由 Cursor 管理，我们用轮询发现变化；GitHub 排队、完整测试和本机轮询都会影响实际到达时间。Mac 睡眠或未登录时暂停本机检查，恢复后继续。
 
 | 阶段 | 实际动作 | 出现问题时 |
 | --- | --- | --- |
@@ -302,7 +309,7 @@ npm ci
 npm run check
 ```
 
-`npm run check` 检查 marketplace、生成包、上游更新合并、Cursor/Claude 清单和 Claude Code 生成树，并运行 pstack 的状态图、Lean、PR 监看、Benny、worktree 和本机桥接测试。GitHub Actions 跑同一组检查。
+`npm run check` 检查 marketplace、生成包、上游更新合并、Cursor/Claude 清单和 Claude Code 生成树，并对打包后的 `statechart` 重跑 TLA+ 和 Lean 测试，接着验证 PR 监看、Benny、worktree 和本机桥接。GitHub Actions 跑同一组检查。
 
 ### 修改与重新生成
 
@@ -321,7 +328,7 @@ npm run check
 | 路径 | 内容 |
 | --- | --- |
 | `.cursor-plugin/marketplace.json` | Cursor 源 marketplace |
-| `pstack/`、17 个顶层插件目录 | 第一方 Cursor 插件源码 |
+| `pstack/` 等 17 个顶层插件目录 | 第一方 Cursor 插件源码 |
 | `third_party/` | 第三方插件源码和许可证 |
 | `codex/.agents/plugins/marketplace.json` | Codex marketplace 清单 |
 | `.agents/plugins/marketplace.json` | GitHub 仓库根索引，插件路径指向 `codex/plugins/` |

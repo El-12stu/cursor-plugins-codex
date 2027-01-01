@@ -5689,6 +5689,91 @@ index 16bd68507bac879f00d9efb90f6a5df689dbbd3a..ec5a18e3c2d32490da65d53531faecf0
 +    "fast-check": "4.10.2"
    }
  }
+diff --git a/skills/statechart/scripts/test/cli.test.ts b/skills/statechart/scripts/test/cli.test.ts
+index ee80722d6fdbb1e3c091c0c9f6f981636f61a264..b1b6ddb351974d9eb4a4625f592f71d67f398735 100644
+--- a/skills/statechart/scripts/test/cli.test.ts
++++ b/skills/statechart/scripts/test/cli.test.ts
+@@ -292,8 +292,10 @@ async function signalWhile<T extends { dir: string; reached: (parent: string) =>
+   child.stderr.on("data", (chunk: Buffer) => (stderr += chunk));
+   const closed = once(child, "close");
+   const end = Date.now() + 60_000;
+-  while (!phase.reached(parent))
++  while (!phase.reached(parent)) {
+     assert.ok(Date.now() < end, "The command did not reach the phase.");
++    await sleep(5);
++  }
+   child.kill(signal);
+   const [status] = await closed;
+   assert.equal(stderr, `${signal} stopped the check, so the command wrote nothing.\n`);
+@@ -329,26 +331,6 @@ async function assertEmpty(dir: string) {
+   assert.deepEqual(fs.readdirSync(dir), []);
+ }
+ 
+-function gridCase(n: number) {
+-  const dir = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "statechart-case-")), "Grid");
+-  fs.cpSync(path.join(here, "grid"), dir, { recursive: true });
+-  for (const run of ["ChartRun.out", "verdict-1.out"])
+-    fs.copyFileSync(path.join(corpus, "Login", run), path.join(dir, run));
+-  const id = (x: number, y: number) => String(1_000_000 + x * n + y);
+-  const lines = ["strict digraph DiskGraph {"];
+-  for (let x = 0; x < n; x++)
+-    for (let y = 0; y < n; y++) {
+-      lines.push(
+-        `${id(x, y)} [label="/\\\\ x = ${x}\\n/\\\\ y = ${y}"${x + y ? "" : ",style = filled"}]`,
+-      );
+-      if (x + 1 < n) lines.push(`${id(x, y)} -> ${id(x + 1, y)} [label="IncX"];`);
+-      if (y + 1 < n) lines.push(`${id(x, y)} -> ${id(x, y + 1)} [label="IncY"];`);
+-    }
+-  lines.push("}");
+-  fs.writeFileSync(path.join(dir, "graph.dot"), lines.join("\n"));
+-  return dir;
+-}
+-
+ function sleepyJava(fakes: string) {
+   const java = path.join(fakes, "java.mjs");
+   const pidFile = path.join(fakes, "java.pid");
+@@ -478,21 +460,28 @@ for (const signal of ["SIGINT", "SIGTERM"] satisfies NodeJS.Signals[]) {
+   );
+ 
+   test(
+-    `${signal} while the command writes its files stops it, and it writes nothing`,
++    `${signal} after the command stages its files stops it before publishing`,
+     { timeout: 60_000 },
+     () =>
+-      signalWhile(signal, () => ({
+-        dir: gridCase(150),
+-        reached: (parent) => {
+-          for (const f of fs.readdirSync(parent, { recursive: true, encoding: "utf8" }))
+-            if (
+-              path.basename(f) === "chart.mmd" &&
+-              fs.statSync(path.join(parent, f), { throwIfNoEntry: false })?.size
+-            )
+-              return true;
+-          return false;
+-        },
+-      })),
++      signalWhile(signal, (fakes) => {
++        const staged = path.join(fakes, "staged");
++        const dir = copyCase("Login", (d) =>
++          fs.appendFileSync(
++            path.join(d, "view.mjs"),
++            `\nimport testFs from "node:fs";\n` +
++              `import testPath from "node:path";\n` +
++              `const rename = testFs.renameSync;\n` +
++              `testFs.renameSync = (from, to) => {\n` +
++              `  if (testPath.basename(from) === "draft" && testPath.basename(to) === "done") {\n` +
++              `    testFs.writeFileSync(${JSON.stringify(staged)}, "");\n` +
++              `    Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 30_000);\n` +
++              `  }\n` +
++              `  return rename(from, to);\n` +
++              `};\n`,
++          ),
++        );
++        return { dir, reached: () => fs.existsSync(staged) };
++      }),
+   );
+ }
+ 
 diff --git a/skills/swarm/SKILL.md b/skills/swarm/SKILL.md
 index cf1deb77e2c7b83f9bda0551430ea166bf062977..0cdb8abfafa05e2f3e1bd9ccd38f737d6e4cdd7f 100644
 --- a/skills/swarm/SKILL.md

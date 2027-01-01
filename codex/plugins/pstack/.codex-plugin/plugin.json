@@ -1,6 +1,6 @@
 {
   "name": "pstack",
-  "version": "0.15.51+codex.defc4895e1ba.7ffd99143ef5",
+  "version": "0.15.51+codex.defc4895e1ba.935cace65074",
   "description": "Rigorous engineering workflows for writing less, higher-quality code, ported from Lauren Tan's Cursor pstack plugin.",
   "author": {
     "name": "Lauren Tan",
