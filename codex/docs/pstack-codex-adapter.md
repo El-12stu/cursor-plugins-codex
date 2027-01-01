@@ -2,7 +2,7 @@
 
 完整安装步骤和用法在[仓库首页](../../README.md#pstack-for-codex)。Codex 需要遵循的工具、路径、权限和调度约定，跟着安装包一起放进 [CODEX.md](../plugins/pstack/CODEX.md)。
 
-pstack 从 `$poteto-mode` 进入。入口根据任务选择 playbook，再读取这次需要的工程原则和 Skill。大多数 Skill 设为显式调用；用户直接点名，或由 playbook 读取。`$setup-pstack` 单独管理存放于 `~/.codex/pstack-models.md` 的角色模型和推理预算。
+pstack 从 `$pstack:poteto-mode` 进入。入口根据任务选择 playbook，再读取这次需要的工程原则和 Skill。大多数 Skill 设为显式调用；用户直接点名，或由 playbook 读取。`$pstack:setup-pstack` 单独管理存放于 `~/.codex/pstack-models.md` 的角色模型和推理预算。
 
 子代理第一步读工作协定 `worker.md`。代码编写和独立复核由不同角色承担；并行修改时分开 worktree。PR 监看通过 `gh` 查询，Benny 通过 Codex 调度与本地 ledger 维护进度。
 

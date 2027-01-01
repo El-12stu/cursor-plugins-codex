@@ -1,0 +1,26 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Helvetica Neue, PingFang SC, sans-serif","primaryTextColor":"#132238","lineColor":"#51657f","background":"#ffffff","actorBkg":"#eaf2fc","actorBorder":"#5990ca","actorTextColor":"#132238","signalColor":"#384f6c","signalTextColor":"#132238","noteBkgColor":"#fff3db","noteBorderColor":"#b08436","noteTextColor":"#132238","labelBoxBkgColor":"#edf6ff","labelTextColor":"#132238","loopTextColor":"#132238"}}}%%
+sequenceDiagram
+    participant C as Cursor 官方
+    participant A as GitHub Actions
+    participant M as 我们的 main
+    participant L as 本机 Codex
+    A->>C: 每 5 分钟检查 pstack/ 的 Git 目录版本
+    alt pstack 内容未变
+        C-->>A: 同一目录版本，结束本轮
+    else pstack 有变化
+        C-->>A: 新源码和版本
+        A->>A: 三方合并 Codex 补丁，生成候选包
+        A->>A: 检查宿主指令、重跑完整测试
+        alt 合并成功且测试通过
+            A->>M: 通过快进提交发布
+        else 冲突或测试失败
+            A-->>M: 记录失败原因，保留旧版
+        end
+    end
+    L->>M: 登录期间每 5 分钟查询已发布版本
+    alt 有新版本且 pstack 已启用
+        M-->>L: 更新 Git marketplace 和 pstack 安装包
+        Note over L: 新会话读取新版本
+    else 没有新版或插件已停用
+        M-->>L: 不执行安装
+    end

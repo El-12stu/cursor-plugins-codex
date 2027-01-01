@@ -10,6 +10,7 @@ const ENTRY = /^skills\/([a-z0-9-]+)\/SKILL\.md$/;
 const NOTE = "Before following this workflow, read [the Codex runtime contract](../../CODEX.md).";
 const CURSOR_METADATA = /^(?:disable-model-invocation|mode|reminder|icon|color):.*\n/gm;
 const CODEX_ADDITIONS = ["automate-maintainer", "automate-team"];
+const CURSOR_RUNTIME = /(?:~\/\.cursor\/|\.cursor\/(?:rules|skills|agents)\/|agent-transcripts\/|cloud_base_branch|run_in_background:\s*true|CURSOR_PLUGIN_ROOT)/;
 
 export function readPstackFiles(directory, prefix = "") {
   const files = new Map();
@@ -57,17 +58,11 @@ export function buildPstackCodex(root) {
   }
 
   const add = (path, value) => files.set(path, { bytes: Buffer.from(value), mode: 0o644 });
-  const manifestPath = ".codex-plugin/plugin.json";
-  const manifest = JSON.parse(files.get(manifestPath).bytes);
-  const digest = createHash("sha256").update(readFileSync(patch)).digest("hex").slice(0, 12);
-  manifest.version = `${pin.version}+codex.${pin.tree.slice(0, 12)}.${digest}`;
-  add(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
-  add("UPSTREAM.json", `${JSON.stringify(pin, null, 2)}\n`);
-
-  const expected = new Set([
+  const skillNames = new Set([
     ...[...upstream.keys()].flatMap((path) => path.match(ENTRY)?.slice(1) ?? []),
     ...CODEX_ADDITIONS,
   ]);
+  const expected = new Set(skillNames);
   for (const [path, file] of files) {
     const name = path.match(ENTRY)?.[1];
     if (!name) continue;
@@ -88,5 +83,34 @@ export function buildPstackCodex(root) {
     }
   }
   if (expected.size) throw new Error(`Missing pstack skills: ${[...expected].join(", ")}`);
+
+  for (const [path, file] of files) {
+    if (!path.endsWith(".md") || path.includes("/test/")) continue;
+    const body = file.bytes.toString();
+    if (path !== "CODEX.md" && CURSOR_RUNTIME.test(body)) {
+      throw new Error(`Port the Cursor-specific runtime instructions in pstack/${path} before publishing`);
+    }
+    const qualified = body.replace(/(?<![\w$])\$([a-z][a-z0-9-]*)(?![\w:-])/g,
+      (mention, name) => skillNames.has(name) ? `$pstack:${name}` : mention);
+    if (qualified !== body) files.set(path, { ...file, bytes: Buffer.from(qualified) });
+  }
+
+  const manifestPath = ".codex-plugin/plugin.json";
+  const manifest = JSON.parse(files.get(manifestPath).bytes);
+  manifest.interface.defaultPrompt = [
+    "$pstack:poteto-mode Use this workflow for my engineering task.",
+    "$pstack:setup-pstack Configure the Codex model roles.",
+    "$pstack:arena Compare independent approaches to this change.",
+  ];
+  add(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+  const hash = createHash("sha256");
+  for (const path of [...files.keys()].sort()) {
+    const { mode, bytes } = files.get(path);
+    hash.update(`${path}\0${mode}\0${bytes.length}\0`).update(bytes);
+  }
+  const digest = hash.digest("hex").slice(0, 12);
+  manifest.version = `${pin.version}+codex.${pin.tree.slice(0, 12)}.${digest}`;
+  add(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+  add("UPSTREAM.json", `${JSON.stringify(pin, null, 2)}\n`);
   return files;
 }

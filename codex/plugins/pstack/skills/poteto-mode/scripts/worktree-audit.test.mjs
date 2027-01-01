@@ -28,7 +28,7 @@ else if (args[0] === '-d' && args[1].startsWith('@')) console.log(new Date(Numbe
 else process.exit(1);
 `, {mode:0o755});
   }
-  const env = {...process.env, HOME:home, PATH:`${bin}:${process.env.PATH}`, GIT_CONFIG_NOSYSTEM:'1'};
+  const env = {...process.env, HOME:home, CODEX_HOME:path.join(home,'.codex'), PATH:`${bin}:${process.env.PATH}`, GIT_CONFIG_NOSYSTEM:'1'};
   const git = (...args) => execFileSync('git', ['-C',repo,...args], {env,encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
   try {
     git('init','-b','main'); git('config','user.name','Fixture'); git('config','user.email','fixture@example.invalid');
@@ -41,6 +41,7 @@ else process.exit(1);
     execFileSync('git',['-C',paths.closed,'commit','--allow-empty','-m','unmerged'],{env,stdio:'ignore'});
     fs.writeFileSync(path.join(paths.scratch,'precious.txt'),'user work');
     fs.writeFileSync(path.join(bin,'gh'),'#!/bin/sh\nprintf \'[{"number":1,"state":"CLOSED","headRefName":"closed"}]\\n\'\n',{mode:0o755});
+    fs.writeFileSync(path.join(bin,'rg'),'#!/bin/sh\nexit 127\n',{mode:0o755});
     const sessions=path.join(home,'.codex','sessions'); fs.mkdirSync(sessions,{recursive:true});
     fs.writeFileSync(path.join(sessions,'recent chat.jsonl'), JSON.stringify({type:'session_meta',payload:{cwd:paths.recent}})+'\n');
     fs.writeFileSync(path.join(sessions,'quoted chat.jsonl'), JSON.stringify({type:'session_meta',payload:{cwd:repo}})+'\n'+JSON.stringify({type:'message',text:paths.quoted})+'\n');

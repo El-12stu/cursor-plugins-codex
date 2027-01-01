@@ -1,6 +1,6 @@
 ---
 name: poteto-mode
-description: poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, $poteto-mode, or requests to work in this style.
+description: poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, $pstack:poteto-mode, or requests to work in this style.
 ---
 
 Before following this workflow, read [the Codex runtime contract](../../CODEX.md). It defines plugin paths, model configuration, delegation, and persistence.
@@ -82,7 +82,7 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 ## Subagents
 
-**Use the installed `poteto-agent` Codex custom agent for subagents inside a playbook step when selectable.** Otherwise spawn a default subagent and tell it to read `agents/poteto-agent.md` from this plugin before working. The chat that receives `$poteto-mode` owns and runs the playbook. Never spawn a `poteto-agent` to run the playbook itself. Routed skills that delegate (`how`, `arena`, `interrogate`, `swarm`) choose the appropriate worker and review pattern. Respect what the skill prescribes.
+**Use the installed `poteto-agent` Codex custom agent for subagents inside a playbook step when selectable.** Otherwise spawn a default subagent and tell it to read `agents/poteto-agent.md` from this plugin before working. The chat that receives `$pstack:poteto-mode` owns and runs the playbook. Never spawn a `poteto-agent` to run the playbook itself. Routed skills that delegate (`how`, `arena`, `interrogate`, `swarm`) choose the appropriate worker and review pattern. Respect what the skill prescribes.
 
 **Defaults for every `spawn_agent` call.** Spawn in the background (a steer or resume of a running agent too, because a foreground call holds your turn while other reports wait), pass file pointers instead of inlining large context, and set an explicit model and reasoning effort per role from `~/.codex/pstack-models.md`. Defaults are `gpt-6-luna @ xhigh` for code and `gpt-6-astra @ xhigh` for prose and judgment. The hardest changes (cross-cutting design, concurrency, or subtle algorithms) use `hardest tasks`, default `gpt-6-astra @ xhigh`, even when the execution steps are precisely specified. Code playbooks read their corresponding `feature, refactoring`, `bug-fix`, `perf-issue`, or `hillclimb` role; prose and judgment read `judgment and prose`. Trivial mechanical edits go to the fast code role. A missing role keeps its default. `inherit-parent` or `auto` omits both overrides.
 

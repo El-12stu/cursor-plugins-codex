@@ -1,6 +1,6 @@
 {
   "name": "pstack",
-  "version": "0.15.51+codex.defc4895e1ba.95d3d8064211",
+  "version": "0.15.51+codex.defc4895e1ba.7ffd99143ef5",
   "description": "Rigorous engineering workflows for writing less, higher-quality code, ported from Lauren Tan's Cursor pstack plugin.",
   "author": {
     "name": "Lauren Tan",
@@ -34,9 +34,9 @@
     ],
     "websiteURL": "https://github.com/El-12stu/cursor-plugins-codex",
     "defaultPrompt": [
-      "Use poteto-mode for this engineering task.",
-      "Configure pstack's Codex model roles.",
-      "Review this change with pstack's agent panel."
+      "$pstack:poteto-mode Use this workflow for my engineering task.",
+      "$pstack:setup-pstack Configure the Codex model roles.",
+      "$pstack:arena Compare independent approaches to this change."
     ],
     "brandColor": "#111111",
     "composerIcon": "./assets/logo.png",

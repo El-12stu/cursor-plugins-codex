@@ -8,7 +8,7 @@ Invoked at the end of every other playbook.
 
 Title: `type(scope): subject`, naming a real symbol when one carries the change. Body: a one-minute briefing under 40 lines with these `##` headings in order, dropping empty ones: `## Why`, `## What changed`, `## Scope`, `## Tradeoffs` (only rejected alternatives a reviewer would otherwise ask about), `## Blast Radius`, `## Verification`.
 
-**PRs.** Run a focused diff cleanup pass over the diff before commit. Run `$no-comments` before review. Write every PR title, PR description, and commit body with `$technical-writing`, then apply `$unslop`. Apply every technical-writing layer except Diátaxis. Use one word for each action, keep articles, and avoid `-ing` when a plain verb works.
+**PRs.** Run a focused diff cleanup pass over the diff before commit. Run `$pstack:no-comments` before review. Write every PR title, PR description, and commit body with `$pstack:technical-writing`, then apply `$pstack:unslop`. Apply every technical-writing layer except Diátaxis. Use one word for each action, keep articles, and avoid `-ing` when a plain verb works.
 
 **Titles.** Conventional Commits `type(scope): subject`, no trailing period. Type such as `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, or `perf`. Scope is the area, such as `pstack` or `poteto-mode`. Subject is short, imperative, and names a real symbol when one carries the change, for example `fix(pstack): retarget opening-a-pr babysit trigger`.
 
@@ -33,4 +33,4 @@ After the sections, attach videos or screenshots when they prove a claim. Full S
 
 **Babysit.** Opening a PR does not start a babysit. Post the URL and keep building. Finish the phase or stack first. Run a separate babysit pass only when the user asks for one after the whole stack exists. A babysit for each new PR stalls the build and spends checks on commits later waves restart. Push back when feedback drifts from intent.
 
-A subagent that opens a PR runs a focused diff cleanup pass and `$no-comments`. It posts the URL and returns to the parent without babysitting, unless it owns Autopilot-full or Autopilot-stack. That owner's brief authorizes the babysit loop: start it after the code-ready report and report merge-ready. The whole-stack waiting rule does not apply to that owner.
+A subagent that opens a PR runs a focused diff cleanup pass and `$pstack:no-comments`. It posts the URL and returns to the parent without babysitting, unless it owns Autopilot-full or Autopilot-stack. That owner's brief authorizes the babysit loop: start it after the code-ready report and report merge-ready. The whole-stack waiting rule does not apply to that owner.

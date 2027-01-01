@@ -1,0 +1,30 @@
+%%{init: {"theme":"base","htmlLabels":false,"themeVariables":{"fontFamily":"PingFang SC, Helvetica Neue, sans-serif","primaryTextColor":"#132238","lineColor":"#51657f","background":"#ffffff","edgeLabelBackground":"#f5f8fb"}}}%%
+flowchart LR
+    subgraph Sources["两个来源，两个职责"]
+        direction TB
+        R["ScriptedAlchemy<br/>移植参考"]
+        U["cursor/plugins<br/>官方更新来源"]
+    end
+    subgraph Delivery["我们的 GitHub 仓库"]
+        direction TB
+        B["上游快照 + Codex 补丁<br/>生成并验证安装包"]
+        C["GitHub main<br/>发布安装包"]
+        B --> C
+    end
+    subgraph Mac["本机 Codex"]
+        direction TB
+        E["通过 Git marketplace<br/>把新版装进 Codex"]
+    end
+    R -.->|确定移植方式| B
+    U -->|只看 pstack/| B
+    C -->|安装 / 更新| E
+
+    classDef source fill:#eaf2fc,stroke:#5990ca,color:#132238
+    classDef build fill:#e9f8f3,stroke:#399484,color:#132238
+    classDef local fill:#fff3db,stroke:#b08436,color:#132238
+    class R,U source
+    class B,C build
+    class E local
+    style Sources fill:#f7faff,stroke:#cad9ec,color:#233b58
+    style Delivery fill:#f4fcf9,stroke:#c6e5dc,color:#233b58
+    style Mac fill:#fffbf2,stroke:#ecdab7,color:#233b58

@@ -4778,7 +4778,7 @@ index b79dbf4b5cc4b42de781d70899545de0e83da2c1..431480f6635ed63327646188c3ab77a9
    "devDependencies": {
      "bun-types": "latest",
 diff --git a/skills/poteto-mode/scripts/worktree-audit.sh b/skills/poteto-mode/scripts/worktree-audit.sh
-index 47e08919d7b08c32923a7bdaaa70b17ca708f5f6..26fdfa8f4fdc778bf76f1029053b662002ffeda1 100755
+index 47e08919d7b08c32923a7bdaaa70b17ca708f5f6..7cf3db05287066efcb0f01937888c16cffe4673b 100755
 --- a/skills/poteto-mode/scripts/worktree-audit.sh
 +++ b/skills/poteto-mode/scripts/worktree-audit.sh
 @@ -28,7 +28,7 @@ cd "$repo" || exit 1
@@ -4833,7 +4833,7 @@ index 47e08919d7b08c32923a7bdaaa70b17ca708f5f6..26fdfa8f4fdc778bf76f1029053b6620
 -transcripts="$HOME/.cursor/projects/$slug/agent-transcripts"
 +# Codex session records. The path match below narrows hits to sessions that
 +# actually operated in this worktree.
-+transcripts="$HOME/.codex/sessions"
++transcripts="${CODEX_HOME:-$HOME/.codex}/sessions"
  now=$(date +%s)
  
  echo "# base: $base"
@@ -4883,7 +4883,7 @@ index 47e08919d7b08c32923a7bdaaa70b17ca708f5f6..26fdfa8f4fdc778bf76f1029053b6620
 +				stamp=$(stat "${stat_fmt[@]}" "$transcript" 2>/dev/null)
 +				if [ "$stamp" -gt "$last_ts" ] 2>/dev/null; then last_ts=$stamp; fi
 +			fi
-+		done < <(rg --files --hidden -0 -g '*.jsonl' "$transcripts" 2>/dev/null)
++		done < <(find "$transcripts" -type f -name '*.jsonl' -print0 2>/dev/null)
 +		if [ "$last_ts" -gt 0 ]; then last=$(fmt_day "$last_ts" 2>/dev/null); fi
  	fi
  	recent=$([ "$last_ts" -gt 0 ] 2>/dev/null && [ $(( (now - last_ts) / 86400 )) -le 4 ] && echo yes || echo no)
@@ -4899,10 +4899,10 @@ index 47e08919d7b08c32923a7bdaaa70b17ca708f5f6..26fdfa8f4fdc778bf76f1029053b6620
  	esac
 diff --git a/skills/poteto-mode/scripts/worktree-audit.test.mjs b/skills/poteto-mode/scripts/worktree-audit.test.mjs
 new file mode 100644
-index 0000000000000000000000000000000000000000..ab6f41d0052ec0651164b9d5e626b93b1b766891
+index 0000000000000000000000000000000000000000..cd307c77698a8b8d0d2fe09359d551d9dd832754
 --- /dev/null
 +++ b/skills/poteto-mode/scripts/worktree-audit.test.mjs
-@@ -0,0 +1,95 @@
+@@ -0,0 +1,96 @@
 +import { test } from 'node:test';
 +import assert from 'node:assert/strict';
 +import { execFileSync } from 'node:child_process';
@@ -4933,7 +4933,7 @@ index 0000000000000000000000000000000000000000..ab6f41d0052ec0651164b9d5e626b93b
 +else process.exit(1);
 +`, {mode:0o755});
 +  }
-+  const env = {...process.env, HOME:home, PATH:`${bin}:${process.env.PATH}`, GIT_CONFIG_NOSYSTEM:'1'};
++  const env = {...process.env, HOME:home, CODEX_HOME:path.join(home,'.codex'), PATH:`${bin}:${process.env.PATH}`, GIT_CONFIG_NOSYSTEM:'1'};
 +  const git = (...args) => execFileSync('git', ['-C',repo,...args], {env,encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
 +  try {
 +    git('init','-b','main'); git('config','user.name','Fixture'); git('config','user.email','fixture@example.invalid');
@@ -4946,6 +4946,7 @@ index 0000000000000000000000000000000000000000..ab6f41d0052ec0651164b9d5e626b93b
 +    execFileSync('git',['-C',paths.closed,'commit','--allow-empty','-m','unmerged'],{env,stdio:'ignore'});
 +    fs.writeFileSync(path.join(paths.scratch,'precious.txt'),'user work');
 +    fs.writeFileSync(path.join(bin,'gh'),'#!/bin/sh\nprintf \'[{"number":1,"state":"CLOSED","headRefName":"closed"}]\\n\'\n',{mode:0o755});
++    fs.writeFileSync(path.join(bin,'rg'),'#!/bin/sh\nexit 127\n',{mode:0o755});
 +    const sessions=path.join(home,'.codex','sessions'); fs.mkdirSync(sessions,{recursive:true});
 +    fs.writeFileSync(path.join(sessions,'recent chat.jsonl'), JSON.stringify({type:'session_meta',payload:{cwd:paths.recent}})+'\n');
 +    fs.writeFileSync(path.join(sessions,'quoted chat.jsonl'), JSON.stringify({type:'session_meta',payload:{cwd:repo}})+'\n'+JSON.stringify({type:'message',text:paths.quoted})+'\n');

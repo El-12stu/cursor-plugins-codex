@@ -2,7 +2,7 @@ name: Track pstack upstream
 
 on:
   schedule:
-    - cron: "23 3 * * *"
+    - cron: "2-57/5 * * * *"
   workflow_dispatch:
 
 permissions: {}

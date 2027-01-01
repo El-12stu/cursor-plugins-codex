@@ -66,7 +66,7 @@ fi
 
 # Codex session records. The path match below narrows hits to sessions that
 # actually operated in this worktree.
-transcripts="$HOME/.codex/sessions"
+transcripts="${CODEX_HOME:-$HOME/.codex}/sessions"
 now=$(date +%s)
 
 echo "# base: $base"
@@ -113,7 +113,7 @@ git worktree list --porcelain -z | while IFS= read -r -d '' record; do
 				stamp=$(stat "${stat_fmt[@]}" "$transcript" 2>/dev/null)
 				if [ "$stamp" -gt "$last_ts" ] 2>/dev/null; then last_ts=$stamp; fi
 			fi
-		done < <(rg --files --hidden -0 -g '*.jsonl' "$transcripts" 2>/dev/null)
+		done < <(find "$transcripts" -type f -name '*.jsonl' -print0 2>/dev/null)
 		if [ "$last_ts" -gt 0 ]; then last=$(fmt_day "$last_ts" 2>/dev/null); fi
 	fi
 	recent=$([ "$last_ts" -gt 0 ] 2>/dev/null && [ $(( (now - last_ts) / 86400 )) -le 4 ] && echo yes || echo no)

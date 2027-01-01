@@ -1,0 +1,14 @@
+%%{init: {"theme":"base","htmlLabels":false,"themeVariables":{"fontFamily":"PingFang SC, Helvetica Neue, sans-serif","primaryTextColor":"#132238","lineColor":"#51657f","background":"#ffffff","edgeLabelBackground":"#f5f8fb"}}}%%
+flowchart TB
+    U["调用 pstack:poteto-mode<br/>给出目标和验收条件"] --> P["选修复、开发或评审 playbook<br/>按步骤读取 Skill 和工程原则"]
+    P -->|主代理完成| W["执行步骤并复现结果"]
+    P -->|需要独立分工| A["按角色启动子代理，从 worker.md 交接<br/>多人写代码时各用一个 worktree"]
+    W --> V["重跑验收条件<br/>交付改动、测试结果和待处理项"]
+    A --> V
+
+    classDef entry fill:#eaf2fc,stroke:#5990ca,color:#132238
+    classDef branch fill:#fff3db,stroke:#b08436,color:#132238
+    classDef finish fill:#e9f8f3,stroke:#399484,color:#132238
+    class U,P entry
+    class A,W branch
+    class V finish

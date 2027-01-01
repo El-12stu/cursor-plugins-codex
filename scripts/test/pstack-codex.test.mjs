@@ -13,6 +13,9 @@ test("pstack ships the latest router, bundled tools and explicit invocation", ()
   const router = text("skills/poteto-mode/SKILL.md");
   const pin = JSON.parse(text("UPSTREAM.json"));
   assert.ok(JSON.parse(text(".codex-plugin/plugin.json")).version.startsWith(`${pin.version}+codex.`));
+  assert.match(JSON.parse(text(".codex-plugin/plugin.json")).interface.defaultPrompt[0], /^\$pstack:poteto-mode /);
+  assert.match(text("README.md"), /\$pstack:poteto-mode this pr/);
+  assert.match(text("skills/poteto-help/SKILL.md"), /Type \$pstack:poteto-help/);
   assert.match(router, /worker\.md/);
   assert.doesNotMatch(router, /claude-opus|orchestrate\.md|pstack-models\.mdc/);
   assert.equal(files.has("skills/poteto-mode/playbooks/orchestrate.md"), false);

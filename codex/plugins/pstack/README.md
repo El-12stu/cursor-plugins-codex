@@ -26,28 +26,28 @@ Start a new Codex task after installation. Personas are loaded from bundled inst
 
 two steps:
 
-1. run [`$setup-pstack`](./skills/setup-pstack/SKILL.md), pick a reasoning budget, and choose which models you want.
-2. use [`$poteto-mode`](./skills/poteto-mode/SKILL.md) whenever you're doing anything that requires rigor.
+1. run [`$pstack:setup-pstack`](./skills/setup-pstack/SKILL.md), pick a reasoning budget, and choose which models you want.
+2. use [`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) whenever you're doing anything that requires rigor.
 
-new here? the [pstack guide](./docs/guide/README.md) walks you through a first real task, from setup and prompting through verification and overnight runs. stuck, or unsure which skill fits? ask [`$poteto-help`](./skills/poteto-help/SKILL.md).
+new here? the [pstack guide](./docs/guide/README.md) walks you through a first real task, from setup and prompting through verification and overnight runs. stuck, or unsure which skill fits? ask [`$pstack:poteto-help`](./skills/poteto-help/SKILL.md).
 
-that's it. the other skills are situational; the mode skill uses them as needed. out of the box, fast code goes to gpt-6-luna, exploration to gpt-6.1-sol, and the hardest judgment to gpt-6-astra. [`$setup-pstack`](./skills/setup-pstack/SKILL.md) changes any role.
+that's it. the other skills are situational; the mode skill uses them as needed. out of the box, fast code goes to gpt-6-luna, exploration to gpt-6.1-sol, and the hardest judgment to gpt-6-astra. [`$pstack:setup-pstack`](./skills/setup-pstack/SKILL.md) changes any role.
 
 ## usage
 
-use [`$poteto-mode`](./skills/poteto-mode/SKILL.md) at the start of a task. it reads your request, picks from a set of playbooks, and runs the other skills as the steps need them.
+use [`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) at the start of a task. it reads your request, picks from a set of playbooks, and runs the other skills as the steps need them.
 
-### just use [`$poteto-mode`](./skills/poteto-mode/SKILL.md)
+### just use [`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md)
 
 this skill is the main shortcut. i use it whenever i need the agent to do rigorous engineering work. it comes with twenty-two playbooks:
 
 ```
-$poteto-mode this pr has a subtle bug where the scroll drifts every 750ms even when idle. repro
+$pstack:poteto-mode this pr has a subtle bug where the scroll drifts every 750ms even when idle. repro
 first, then fix and verify.
 ```
 
 ```
-$poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by
+$pstack:poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by
 morning.
 ```
 
@@ -93,18 +93,18 @@ the full rules and playbooks live in [`skills/poteto-mode/SKILL.md`](./skills/po
 
 Ask Codex to use poteto-mode throughout the task. This is a standing task instruction, retained in resume notes; Codex does not support Cursor mode/reminder metadata or automatic activation across unrelated tasks.
 
-[`$poteto-mode`](./skills/poteto-mode/SKILL.md) works with Codex goals, heartbeat automations, and bounded monitoring loops for long-running work.
+[`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) works with Codex goals, heartbeat automations, and bounded monitoring loops for long-running work.
 
 ## skills
 
-[`$poteto-mode`](./skills/poteto-mode/SKILL.md) runs most of these for you when a step needs them (`how`, `why`, `architect`, `arena`, `swarm`, `interrogate`, `unslop`, `no-comments`, `technical-writing`, `tdd`, and the principles). the table below is for when you want one directly:
+[`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) runs most of these for you when a step needs them (`how`, `why`, `architect`, `arena`, `swarm`, `interrogate`, `unslop`, `no-comments`, `technical-writing`, `tdd`, and the principles). the table below is for when you want one directly:
 
 ```
-$how do we cancel runs? do we have an n+1 when we look up every run to cancel?
+$pstack:how do we cancel runs? do we have an n+1 when we look up every run to cancel?
 ```
 
 ```
-$interrogate review this pr.
+$pstack:interrogate review this pr.
 ```
 
 <details>
@@ -112,44 +112,44 @@ $interrogate review this pr.
 
 | skill | use it when |
 |---|---|
-| [`$poteto-help`](./skills/poteto-help/SKILL.md) | you want setup help, a skill choice, or a prompt for your task. |
-| [`$correct`](./skills/correct/SKILL.md) | you want repeated agent mistakes prevented through architecture, types, checks, or tests. |
-| [`$benchmark-checklist`](./skills/benchmark-checklist/SKILL.md) | you need to vet a measured performance number before acting on it. |
-| [`$poteto-mode`](./skills/poteto-mode/SKILL.md) | default entry point for any non-trivial task. |
-| [`$how`](./skills/how/SKILL.md) | you want a walkthrough of how a subsystem works. |
-| [`$why`](./skills/why/SKILL.md) | you want to know why something was built this way. discovers available MCPs at run time and queries each evidence category in parallel (source control, issue tracker, long-form docs, real-time chat, infra observability, error tracking, analytics warehouse). |
-| [`$recall`](./skills/recall/SKILL.md) | you're starting or resuming work and want your recent context on a topic rebuilt from your own chat history and the shared record, handed back as a tight current-state brief. |
-| [`$ketchup`](./skills/ketchup/SKILL.md) | Understand what changed in this chat, with visuals and every pending decision explained. |
-| [`$ketchup-video`](./skills/ketchup-video/SKILL.md) | you want the `$ketchup` catch-up as a short subtitled video of slides, with the calls waiting on you as text under it. |
-| [`$blast-radius`](./skills/blast-radius/SKILL.md) | you have a small-looking change and want to know what else it could break, with the one fact it's safe because of proven by running code, not asserted. |
-| [`$architect`](./skills/architect/SKILL.md) | you're about to write code that crosses a function boundary and want the caller's usage, types, and module shape settled first. |
-| [`$arena`](./skills/arena/SKILL.md) | you want N parallel attempts at the same thing, then to grab the best parts of each. |
-| [`$swarm`](./skills/swarm/SKILL.md) | you want N parallel workers across different slices or races, then one aggregated report. |
-| [`$interrogate`](./skills/interrogate/SKILL.md) | you have a diff and want different models to try to break it, keeping only findings a run proves. |
-| [`$automate-me`](./skills/automate-me/SKILL.md) | you want your own `-mode` skill, drafted from how you've actually worked. |
-| [`$automate-maintainer`](./skills/automate-maintainer/SKILL.md) | you want modes based on one or more named GitHub maintainers' code and review conventions. |
-| [`$automate-team`](./skills/automate-team/SKILL.md) | you want to discover a repository's core contributors and capture their shared conventions and differences. |
-| [`$make-bot-ui`](./skills/make-bot-ui/SKILL.md) | you want a page or dashboard in front of an existing Codex-backed endpoint or a safe local `codex exec` bridge. |
-| [`$setup-pstack`](./skills/setup-pstack/SKILL.md) | you want to choose Codex models and reasoning effort per pstack role. |
-| [`$reflect`](./skills/reflect/SKILL.md) | a long task landed and you want the recipe captured as a skill edit. |
-| [`$reframe`](./skills/reframe/SKILL.md) | clarify a task whose framing may be hiding the right question. |
-| [`$teach`](./skills/teach/SKILL.md) | you want to actually understand a change or subsystem, not just have it summarized. runs how + why and weaves one plain explanation, built up diagram by diagram. |
-| [`$tdd`](./skills/tdd/SKILL.md) | you're fixing a bug and there's a cheap local test path. write the failing test first, then the fix. |
-| [`$no-comments`](./skills/no-comments/SKILL.md) | strip comments before review; spawns Comment Sicko, fixes accepted findings, offers encodings for claimed constraints. |
-| [`$no-prose`](./skills/no-prose/SKILL.md) | replace enforceable agent instructions with code and test the value of what remains. |
-| [`$typescript-best-practices`](./skills/typescript-best-practices/SKILL.md) | you're reading or editing typescript. grounds the type-system-discipline principle in syntax. |
-| [`$figure-it-out`](./skills/figure-it-out/SKILL.md) | no bundled playbook fits. designs a rigorous, auditable playbook for the task. |
-| [`$show-me-your-work`](./skills/show-me-your-work/SKILL.md) | you want a reviewable decision trail. logs decisions to a tsv you can commit. |
-| [`$create-verification-skill`](./skills/create-verification-skill/SKILL.md) | your project has no scripted way to prove app behavior. generates a project-local verify skill with a feature map, for any language or platform. |
-| [`$maintain-verification-skill`](./skills/maintain-verification-skill/SKILL.md) | your verify skill's feature map has drifted from the app. source wave + one live pass, at most one PR of proven corrections. |
-| [`$unslop`](./skills/unslop/SKILL.md) | you're cleaning up writing. removes AI tells. |
-| [`$bro`](./skills/bro/SKILL.md) | you want the last message restated in plain human language, no jargon. |
-| [`$technical-writing`](./skills/technical-writing/SKILL.md) | layered doc standard (Diátaxis + Google developer style + STE + Global English) for docs, RFCs, readmes, PR descriptions, commit messages. |
-| [`$in-your-own-words`](./skills/in-your-own-words/SKILL.md) | you want the agent to play back your goal and the problem before it starts. runs only when you type `$in-your-own-words`. |
-| [`$sharpen`](./skills/sharpen/SKILL.md) | you want a prompt made deeper, not bigger, before you send it: what a top professional would do that you didn't ask for, the raw material they'd start from, their methods and tools, and an outside check that the result is right. hands back the rewritten prompt and leaves your choices open. doesn't do the task. runs only when you type `$sharpen`. |
-| [`$create-formal-verification-skill`](./skills/create-formal-verification-skill/SKILL.md) | tests can't reach the case that breaks a race, retry, state machine, parser, or unsafe code. verifies one property with the tool that fits and generates a project-local skill to recheck it on every change. |
-| [`$maintain-formal-verification-skill`](./skills/maintain-formal-verification-skill/SKILL.md) | code your formal verification covers has changed since it was last checked. updates the model, harness, or properties to match the code, reruns, and says whether each failure is drift in the verification or a bug in the code. |
-| [`$statechart`](./skills/statechart/SKILL.md) | someone who owns the behavior needs to see it, not read a spec. checks a tla+ model, draws what the user sees as a mermaid statechart, marks each state that breaks a rule, and gives the shortest path to each one. |
+| [`$pstack:poteto-help`](./skills/poteto-help/SKILL.md) | you want setup help, a skill choice, or a prompt for your task. |
+| [`$pstack:correct`](./skills/correct/SKILL.md) | you want repeated agent mistakes prevented through architecture, types, checks, or tests. |
+| [`$pstack:benchmark-checklist`](./skills/benchmark-checklist/SKILL.md) | you need to vet a measured performance number before acting on it. |
+| [`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) | default entry point for any non-trivial task. |
+| [`$pstack:how`](./skills/how/SKILL.md) | you want a walkthrough of how a subsystem works. |
+| [`$pstack:why`](./skills/why/SKILL.md) | you want to know why something was built this way. discovers available MCPs at run time and queries each evidence category in parallel (source control, issue tracker, long-form docs, real-time chat, infra observability, error tracking, analytics warehouse). |
+| [`$pstack:recall`](./skills/recall/SKILL.md) | you're starting or resuming work and want your recent context on a topic rebuilt from your own chat history and the shared record, handed back as a tight current-state brief. |
+| [`$pstack:ketchup`](./skills/ketchup/SKILL.md) | Understand what changed in this chat, with visuals and every pending decision explained. |
+| [`$pstack:ketchup-video`](./skills/ketchup-video/SKILL.md) | you want the `$pstack:ketchup` catch-up as a short subtitled video of slides, with the calls waiting on you as text under it. |
+| [`$pstack:blast-radius`](./skills/blast-radius/SKILL.md) | you have a small-looking change and want to know what else it could break, with the one fact it's safe because of proven by running code, not asserted. |
+| [`$pstack:architect`](./skills/architect/SKILL.md) | you're about to write code that crosses a function boundary and want the caller's usage, types, and module shape settled first. |
+| [`$pstack:arena`](./skills/arena/SKILL.md) | you want N parallel attempts at the same thing, then to grab the best parts of each. |
+| [`$pstack:swarm`](./skills/swarm/SKILL.md) | you want N parallel workers across different slices or races, then one aggregated report. |
+| [`$pstack:interrogate`](./skills/interrogate/SKILL.md) | you have a diff and want different models to try to break it, keeping only findings a run proves. |
+| [`$pstack:automate-me`](./skills/automate-me/SKILL.md) | you want your own `-mode` skill, drafted from how you've actually worked. |
+| [`$pstack:automate-maintainer`](./skills/automate-maintainer/SKILL.md) | you want modes based on one or more named GitHub maintainers' code and review conventions. |
+| [`$pstack:automate-team`](./skills/automate-team/SKILL.md) | you want to discover a repository's core contributors and capture their shared conventions and differences. |
+| [`$pstack:make-bot-ui`](./skills/make-bot-ui/SKILL.md) | you want a page or dashboard in front of an existing Codex-backed endpoint or a safe local `codex exec` bridge. |
+| [`$pstack:setup-pstack`](./skills/setup-pstack/SKILL.md) | you want to choose Codex models and reasoning effort per pstack role. |
+| [`$pstack:reflect`](./skills/reflect/SKILL.md) | a long task landed and you want the recipe captured as a skill edit. |
+| [`$pstack:reframe`](./skills/reframe/SKILL.md) | clarify a task whose framing may be hiding the right question. |
+| [`$pstack:teach`](./skills/teach/SKILL.md) | you want to actually understand a change or subsystem, not just have it summarized. runs how + why and weaves one plain explanation, built up diagram by diagram. |
+| [`$pstack:tdd`](./skills/tdd/SKILL.md) | you're fixing a bug and there's a cheap local test path. write the failing test first, then the fix. |
+| [`$pstack:no-comments`](./skills/no-comments/SKILL.md) | strip comments before review; spawns Comment Sicko, fixes accepted findings, offers encodings for claimed constraints. |
+| [`$pstack:no-prose`](./skills/no-prose/SKILL.md) | replace enforceable agent instructions with code and test the value of what remains. |
+| [`$pstack:typescript-best-practices`](./skills/typescript-best-practices/SKILL.md) | you're reading or editing typescript. grounds the type-system-discipline principle in syntax. |
+| [`$pstack:figure-it-out`](./skills/figure-it-out/SKILL.md) | no bundled playbook fits. designs a rigorous, auditable playbook for the task. |
+| [`$pstack:show-me-your-work`](./skills/show-me-your-work/SKILL.md) | you want a reviewable decision trail. logs decisions to a tsv you can commit. |
+| [`$pstack:create-verification-skill`](./skills/create-verification-skill/SKILL.md) | your project has no scripted way to prove app behavior. generates a project-local verify skill with a feature map, for any language or platform. |
+| [`$pstack:maintain-verification-skill`](./skills/maintain-verification-skill/SKILL.md) | your verify skill's feature map has drifted from the app. source wave + one live pass, at most one PR of proven corrections. |
+| [`$pstack:unslop`](./skills/unslop/SKILL.md) | you're cleaning up writing. removes AI tells. |
+| [`$pstack:bro`](./skills/bro/SKILL.md) | you want the last message restated in plain human language, no jargon. |
+| [`$pstack:technical-writing`](./skills/technical-writing/SKILL.md) | layered doc standard (Diátaxis + Google developer style + STE + Global English) for docs, RFCs, readmes, PR descriptions, commit messages. |
+| [`$pstack:in-your-own-words`](./skills/in-your-own-words/SKILL.md) | you want the agent to play back your goal and the problem before it starts. runs only when you type `$pstack:in-your-own-words`. |
+| [`$pstack:sharpen`](./skills/sharpen/SKILL.md) | you want a prompt made deeper, not bigger, before you send it: what a top professional would do that you didn't ask for, the raw material they'd start from, their methods and tools, and an outside check that the result is right. hands back the rewritten prompt and leaves your choices open. doesn't do the task. runs only when you type `$pstack:sharpen`. |
+| [`$pstack:create-formal-verification-skill`](./skills/create-formal-verification-skill/SKILL.md) | tests can't reach the case that breaks a race, retry, state machine, parser, or unsafe code. verifies one property with the tool that fits and generates a project-local skill to recheck it on every change. |
+| [`$pstack:maintain-formal-verification-skill`](./skills/maintain-formal-verification-skill/SKILL.md) | code your formal verification covers has changed since it was last checked. updates the model, harness, or properties to match the code, reruns, and says whether each failure is drift in the verification or a bug in the code. |
+| [`$pstack:statechart`](./skills/statechart/SKILL.md) | someone who owns the behavior needs to see it, not read a spec. checks a tla+ model, draws what the user sees as a mermaid statechart, marks each state that breaks a rule, and gives the shortest path to each one. |
 
 </details>
 
@@ -157,58 +157,58 @@ $interrogate review this pr.
 
 ### examples
 
-mostly i type [`$poteto-mode`](./skills/poteto-mode/SKILL.md) at the start of a task and let it route to a playbook. the other skills fire as the steps need them. a few i reach for directly.
+mostly i type [`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) at the start of a task and let it route to a playbook. the other skills fire as the steps need them. a few i reach for directly.
 
 
 <details>
 <summary>all the examples</summary>
 
 ```
-bug fix:           $poteto-mode this pr has a subtle bug where the scroll drifts every 750ms even
+bug fix:           $pstack:poteto-mode this pr has a subtle bug where the scroll drifts every 750ms even
                    when idle. repro first, then fix and verify.
-perf:              $poteto-mode a big list takes a second or two to load even though we virtualize.
+perf:              $pstack:poteto-mode a big list takes a second or two to load even though we virtualize.
                    run a cpu trace and tell me why.
-feature:           $poteto-mode build a small feature behind a feature flag. verify it really works.
-prototype:         $poteto-mode build two prototypes of the markdown renderer so we can compare.
+feature:           $pstack:poteto-mode build a small feature behind a feature flag. verify it really works.
+prototype:         $pstack:poteto-mode build two prototypes of the markdown renderer so we can compare.
                    spawn an agent for each.
-multi-phase:       $poteto-mode open source these skills as a plugin. nothing internal leaks, work
+multi-phase:       $pstack:poteto-mode open source these skills as a plugin. nothing internal leaks, work
                    in a temp dir, show me the dependency graph first.
-overnight run:     $poteto-mode i'm going to bed. land the stack even if ci flakes. i want
+overnight run:     $pstack:poteto-mode i'm going to bed. land the stack even if ci flakes. i want
                    everything merged by morning.
-babysit:           $poteto-mode check on pr 123. anything outstanding?
-visual parity:     $poteto-mode the row spacing is too tall when this flag is on. the second image
+babysit:           $pstack:poteto-mode check on pr 123. anything outstanding?
+visual parity:     $pstack:poteto-mode the row spacing is too tall when this flag is on. the second image
                    is correct. repro and fix until it matches.
-figure it out:     $poteto-mode i'm stepping away. migrate every caller from the synchronous store
+figure it out:     $pstack:poteto-mode i'm stepping away. migrate every caller from the synchronous store
                    to the new async one, keeping behavior identical. i want to trust it was done
                    right when i'm back.
-how:               $how do we cancel runs? do we have an n+1 when we look up every run to cancel?
-why:               $why is this feature flag not on yet?
-architect:         design this instrumentation to be high signal with no false positives. $architect
+how:               $pstack:how do we cancel runs? do we have an n+1 when we look up every run to cancel?
+why:               $pstack:why is this feature flag not on yet?
+architect:         design this instrumentation to be high signal with no false positives. $pstack:architect
                    this first.
-arena:             $arena take my prompt to the arena verbatim. i want to compare their proposals
+arena:             $pstack:arena take my prompt to the arena verbatim. i want to compare their proposals
                    with yours.
-swarm:             $swarm check every package under packages/ against its check.sh. one worker per
+swarm:             $pstack:swarm check every package under packages/ against its check.sh. one worker per
                    package. one report.
-interrogate:       $interrogate review this pr.
-tdd:               $tdd implement
+interrogate:       $pstack:interrogate review this pr.
+tdd:               $pstack:tdd implement
 unslop:            can we unslop and tighten the new changes?
-reflect:           $reflect that took too long. capture what we learned so the next run doesn't
+reflect:           $pstack:reflect that took too long. capture what we learned so the next run doesn't
                    repeat it.
-correct:           $correct
-help:              $poteto-help which skill should i use to review this branch?
-show-me-your-work: $show-me-your-work keep a decision trail i can review when i'm back.
-automate-me:       $automate-me
+correct:           $pstack:correct
+help:              $pstack:poteto-help which skill should i use to review this branch?
+show-me-your-work: $pstack:show-me-your-work keep a decision trail i can review when i'm back.
+automate-me:       $pstack:automate-me
 ```
 
 </details>
 
 ## the `poteto-agent` and Comment Sicko subagents
 
-`$poteto-mode` runs in the chat that receives it. That chat owns the playbook, task list, and every subagent spawn. The bundled `poteto-agent` persona handles delegated tasks and reads `poteto-mode` in full before working. Do not spawn it to run the parent’s playbook.
+`$pstack:poteto-mode` runs in the chat that receives it. That chat owns the playbook, task list, and every subagent spawn. The bundled `poteto-agent` persona handles delegated tasks and reads `poteto-mode` in full before working. Do not spawn it to run the parent’s playbook.
 
-[`$poteto-mode`](./skills/poteto-mode/SKILL.md) and the [`poteto-agent`](./agents/poteto-agent.md) route through the same wrapper.
+[`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) and the [`poteto-agent`](./agents/poteto-agent.md) route through the same wrapper.
 
-pstack also ships [Comment Sicko](./agents/comment-sicko.md), a read-only custom agent. usually invoke it through [`$no-comments`](./skills/no-comments/SKILL.md), not directly.
+pstack also ships [Comment Sicko](./agents/comment-sicko.md), a read-only custom agent. usually invoke it through [`$pstack:no-comments`](./skills/no-comments/SKILL.md), not directly.
 
 ## principles
 
@@ -252,17 +252,17 @@ pstack uses Codex's built-in `skill-creator`, subagent collaboration tools, brow
 
 ## why are there no planning skills?
 
-codex plan mode works with pstack. if you want a plan, [`$poteto-mode`](./skills/poteto-mode/SKILL.md) covers it, but planning is not the default.
+codex plan mode works with pstack. if you want a plan, [`$pstack:poteto-mode`](./skills/poteto-mode/SKILL.md) covers it, but planning is not the default.
 
 ## make it yours
 
 `poteto-mode` is my style. you may not want exactly that.
 
-type [`$automate-me`](./skills/automate-me/SKILL.md). it mines your recent transcripts, drafts a `<your-name>-mode` skill from how you've actually worked, and routes through pstack underneath. you keep pstack as the base and end up with your own routing skill alongside `poteto-mode`.
+type [`$pstack:automate-me`](./skills/automate-me/SKILL.md). it mines your recent transcripts, drafts a `<your-name>-mode` skill from how you've actually worked, and routes through pstack underneath. you keep pstack as the base and end up with your own routing skill alongside `poteto-mode`.
 
-models are configurable too. type [`$setup-pstack`](./skills/setup-pstack/SKILL.md). it writes `~/.codex/pstack-models.md`, which delegating skills read before spawning agents. absent roles keep their defaults.
+models are configurable too. type [`$pstack:setup-pstack`](./skills/setup-pstack/SKILL.md). it writes `~/.codex/pstack-models.md`, which delegating skills read before spawning agents. absent roles keep their defaults.
 
-when a default changes, a rule written before the change still pins the old default. delete those role lines, or delete the file, then run `$setup-pstack` again. a rerun preserves configured models, lists, and inheritance aliases unless you choose a replacement.
+when a default changes, a rule written before the change still pins the old default. delete those role lines, or delete the file, then run `$pstack:setup-pstack` again. a rerun preserves configured models, lists, and inheritance aliases unless you choose a replacement.
 
 ## automations
 

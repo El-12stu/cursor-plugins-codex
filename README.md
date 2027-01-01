@@ -20,6 +20,20 @@
 
 ## 架构
 
+### pstack 的系统上下文
+
+![pstack for Codex 的上游、打包与本机安装架构](docs/architecture/pstack-context.png)
+
+[查看 Mermaid 源文件](docs/architecture/pstack-context.mmd)
+
+| 仓库 | 在这套系统里的职责 |
+| --- | --- |
+| [`cursor/plugins`](https://github.com/cursor/plugins/tree/main/pstack) | 官方源码。跟踪器只读取 `main` 下的 `pstack/`，用 Git tree 标识判断内容是否变了。 |
+| [`ScriptedAlchemy/pstack-codex`](https://github.com/ScriptedAlchemy/pstack-codex) | Codex 移植的设计参考。保留它的原生插件、显式调用、角色配置、PR 监看和辅助自动化。它不参与上游版本检测。 |
+| `El-12stu/cursor-plugins-codex` | 存放官方源码快照、Codex 补丁和生成的安装包。用户通过这个仓库安装和接收更新。 |
+
+### Marketplace 的打包结构
+
 ![Cursor 插件到 Codex marketplace 的项目架构](docs/assets/architecture.png)
 
 项目分成四层：
@@ -81,39 +95,48 @@ Marketplace 是插件索引，manifest 描述包里的组件，Skill 提供工�
 
 ## pstack for Codex
 
-这版从 [ScriptedAlchemy 的 Codex 移植](https://github.com/ScriptedAlchemy/pstack-codex) 出发，把它锁定的上游 `0.15.36` 升到 [`0.15.51`](codex/pstack/upstream.json)。独立保留学习项目维护习惯的 `$automate-maintainer` 和 `$automate-team`，也带上最新版的 `$no-prose`、worker 交接说明、精简后的 `$reflect`，以及支持 TLC 和 Lean 4 的 `$statechart`。旧版 Orchestrate playbook 已随上游退役：多 PR 先用 Multi-phase plan 列清依赖，执行时再按顺序或并行推进。
+这版从 [ScriptedAlchemy 的 Codex 移植](https://github.com/ScriptedAlchemy/pstack-codex) 出发，把它锁定的上游 `0.15.36` 升到 [`0.15.51`](codex/pstack/upstream.json)。保留从项目历史学习维护习惯的 `automate-maintainer` 和 `automate-team`，也带上新版的 `no-prose`、worker 交接说明、精简后的 `reflect`，以及支持 TLC 和 Lean 4 的 `statechart`。旧版 Orchestrate playbook 已随上游退役：多 PR 先用 Multi-phase plan 列清依赖，执行时再按顺序或并行推进。
+
+![在 Codex 中调用 pstack 的任务路由、分工和验收流程](docs/architecture/pstack-runtime.png)
+
+[查看 Mermaid 源文件](docs/architecture/pstack-runtime.mmd)
+
+Skill 是一项可以单独调用的能力，例如解释代码；playbook 是一类任务的步骤，例如修 Bug；工程原则约束每一步怎么做，例如改完要重跑导致问题的原始操作。`poteto-mode` 接到任务后先挑 playbook，再读步骤需要的 Skill 和原则。
 
 | 在 Codex 里做什么 | 入口和用法 |
 | --- | --- |
-| 修 bug、加功能、查回归 | `$poteto-mode` 选 playbook，列出步骤，再按需读取相应 Skill；其他任务照常使用 Codex |
+| 修 bug、加功能、查回归 | `$pstack:poteto-mode` 选 playbook，列出步骤，再按需读取相应 Skill；其他任务照常使用 Codex |
 | 拆分任务或做独立复核 | 子代理收到工作范围、验收条件和 `worker.md`；并行写代码时各用自己的 Git worktree |
-| 调整不同角色的模型 | `$setup-pstack` 在 `~/.codex/pstack-models.md` 保存角色和推理预算；`inherit-parent` 继承当前会话 |
+| 调整不同角色的模型 | `$pstack:setup-pstack` 在 `~/.codex/pstack-models.md` 保存角色和推理预算；`inherit-parent` 继承当前会话 |
 | 查看 PR 进展 | Babysit 通过 `gh` 看冲突、审查和 CI；Shipping 负责单独的落地验证 |
-| 核对状态机或形式化证明 | `$statechart` 用 TLC 找 TLA+ 反例路径，或从 Lean 4 生成定理依赖和证明图 |
+| 核对状态机或形式化证明 | `$pstack:statechart` 用 TLC 找 TLA+ 反例路径，或从 Lean 4 生成定理依赖和证明图 |
 | 给团队接入定时分诊 | Benny 提供轮询模板和去重记录；按[集成教程](codex/plugins/pstack/automations/benny/README.md)为指定仓库启用 |
 
 装好后新开一个 Codex 会话，试一条你能直接验收的任务：
 
 ```text
-$poteto-mode 修复列表筛选后滚动位置跳回顶部的问题。
+$pstack:poteto-mode 修复列表筛选后滚动位置跳回顶部的问题。
 先复现，再做最小修复。改完重跑同一个操作，并检查清空筛选的行为。
 ```
 
-不确定选哪个 Skill，可以先用 `$poteto-help`。只想查一个模块为什么这样设计，可以直接用 `$why`；只想理解代码怎么跑，用 `$how`。
+不确定选哪个 Skill，可以先用 `$pstack:poteto-help`。只想查一个模块为什么这样设计，可以直接用 `$pstack:why`；只想理解代码怎么跑，用 `$pstack:how`。
 
-### pstack 怎么跟上游更新
+### 官方更新怎么到本机
 
-```mermaid
-flowchart LR
-    A["检查 cursor/plugins 的 pstack 目录"] --> B{"源码有变化？"}
-    B -->|有| C["把 Codex 补丁合到新源码"]
-    C -->|合得上| D["重新打包并跑测试"]
-    D -->|通过| E["更新原仓库的 main"]
-    C -->|有冲突| F["Actions 记录冲突或失败原因"]
-    D -->|失败| F
-```
+![从官方 pstack 更新、验证和发布到本机 Codex 的时序图](docs/architecture/pstack-update.png)
 
-GitHub Actions 每天检查一次，也能在 Actions 页手动运行 **Track pstack upstream**。跟踪器比较 `pstack/` 的 Git 目录版本，其他插件更新时不会触发重打包。新版本通过测试才会发到 `main`；碰到冲突或测试失败，线上安装包继续停在最近一次成功的版本。
+[查看 Mermaid 源文件](docs/architecture/pstack-update.mmd)
+
+GitHub Actions 的 **Track pstack upstream** 每 5 分钟检查一次，也可以在 Actions 页手动运行。官方仓库由 Cursor 管理，我们用轮询发现变化；GitHub 排队、完整测试和本机轮询都会影响实际到达时间。Mac 睡眠或未登录时暂停本机检查，恢复后继续。
+
+| 阶段 | 实际动作 | 出现问题时 |
+| --- | --- | --- |
+| 发现更新 | 比较官方和本地记录的 `pstack/` Git tree。即使官方忘了改版本号，目录内容变了也能发现；其他插件变更不触发打包。 | 暂时连不上 GitHub 时保留当前包，下一轮再查。 |
+| 生成候选 | 在临时目录把 Codex 补丁三方合并到新源码，重建 Codex 安装包与 Claude Code 镜像，检查 Cursor 专用指令是否混进 Codex 包。 | 补丁冲突或宿主检查失败时在 Actions 里显示文件和原因。 |
+| 验证与发布 | 独立任务应用同一份候选补丁，跑包验证、上游测试和 Codex 工具测试。通过后只向 `main` 快进提交这批 pstack 文件。 | 测试失败或 `main` 已前进时保留旧包，避免覆盖其他提交。 |
+| 本机跟进 | macOS 定时任务读取 `main` 的已发布版本。当前已启用的 pstack 有新版时，刷新这个 Git marketplace，再安装并核对版本。 | 已停用或卸载的 pstack 不会被重新打开；网络失败时下一轮重试。 |
+
+安装包版本同时带上游版本、源码目录标识和生成物摘要。这样官方改了源码但没升版本，或者我们只修了 Codex 适配，Codex 都能区分新旧包。
 
 ```bash
 node scripts/sync-pstack.mjs           # 只看上游有没有更新
@@ -123,7 +146,7 @@ node scripts/sync-pstack.mjs --apply &&  # 将可合并的改动带到本地
   npm run check
 ```
 
-维护时看三个位置：[上游版本记录](codex/pstack/upstream.json)、[Codex 补丁](codex/pstack/port.patch) 和[安装包的运行说明](codex/plugins/pstack/CODEX.md)。只想改 Codex 侧行为时，按[补丁维护步骤](codex/docs/pstack-codex-adapter.md#维护-codex-补丁)修改；改完重新打包，安装包会得到新的版本标识。
+维护时看三个位置：[上游版本记录](codex/pstack/upstream.json)、[Codex 补丁](codex/pstack/port.patch) 和[安装包的运行说明](codex/plugins/pstack/CODEX.md)。只改 Codex 行为时，按[补丁维护步骤](codex/docs/pstack-codex-adapter.md#维护-codex-补丁)修改。要回退已发布版本，先暂停 **Track pstack upstream**，再回退对应提交；问题修复后恢复跟踪。
 
 ## 安装到 Codex
 
@@ -139,16 +162,38 @@ codex plugin list --marketplace cursor-plugins-codex
 
 Marketplace 注册后可以安装 608 个条目中的任意插件。先从 pstack 开始，可以直接使用项目的任务路由和工程 playbook；第三方服务插件按自己的工作需要安装。
 
-Git marketplace 更新：
+### 从检出安装
+
+和参考仓库一样，也可以 clone 后运行安装脚本。需要 Git、Node.js 22 或更高版本，以及支持 `codex plugin` 的 Codex。
+
+```bash
+git clone https://github.com/El-12stu/cursor-plugins-codex.git
+cd cursor-plugins-codex
+./scripts/install-pstack.sh
+```
+
+脚本先核对生成物，再把当前检出注册为本地 marketplace，最后安装 pstack。这个入口适合改补丁时在本机验证。
+
+### 让本机跟随 GitHub 发布版本
+
+在 macOS 上执行：
+
+```bash
+./scripts/install-pstack.sh --follow
+```
+
+这会注册 GitHub 版 marketplace、装入当前 pstack，并添加一个用户级定时任务，每 5 分钟检查一次，无须管理员权限。已有会话继续使用它开始时的工作上下文；新会话使用已更新的插件。查看状态、手动检查或停止跟踪：
+
+```bash
+launchctl print "gui/$(id -u)/io.github.el-12stu.pstack-codex-update"
+PSTACK_UPDATE_VERBOSE=1 node scripts/update-pstack-install.mjs
+./scripts/install-pstack.sh --stop-follow
+```
+
+停止跟踪会保留已安装的 pstack。日志在 `~/Library/Application Support/pstack-codex/`。其他系统可以用系统定时工具运行同一份更新脚本；也可以随时手动刷新：
 
 ```bash
 codex plugin marketplace upgrade cursor-plugins-codex
-```
-
-更新某个已经安装的插件：
-
-```bash
-codex plugin remove pstack@cursor-plugins-codex
 codex plugin add pstack@cursor-plugins-codex
 ```
 
