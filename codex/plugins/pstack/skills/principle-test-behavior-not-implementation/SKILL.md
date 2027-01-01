@@ -1,11 +1,9 @@
 ---
 name: principle-test-behavior-not-implementation
 description: "Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change."
-disable-model-invocation: true
 ---
 
-Codex host note: read `../../CODEX_ADAPTER.md` before following any Cursor-specific tool or UI instruction.
-
+Before following this workflow, read [the Codex runtime contract](../../CODEX.md). It defines plugin paths, model configuration, delegation, and persistence.
 
 # Test Behavior, Not Implementation
 

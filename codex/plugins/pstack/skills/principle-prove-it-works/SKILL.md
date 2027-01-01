@@ -1,11 +1,9 @@
 ---
 name: principle-prove-it-works
 description: "Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles.'"
-disable-model-invocation: true
 ---
 
-Codex host note: read `../../CODEX_ADAPTER.md` before following any Cursor-specific tool or UI instruction.
-
+Before following this workflow, read [the Codex runtime contract](../../CODEX.md).
 
 # Prove It Works
 

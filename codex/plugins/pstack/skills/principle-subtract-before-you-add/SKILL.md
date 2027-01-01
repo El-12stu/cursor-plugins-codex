@@ -1,11 +1,9 @@
 ---
 name: principle-subtract-before-you-add
 description: "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base."
-disable-model-invocation: true
 ---
 
-Codex host note: read `../../CODEX_ADAPTER.md` before following any Cursor-specific tool or UI instruction.
-
+Before following this workflow, read [the Codex runtime contract](../../CODEX.md). It defines plugin paths, model configuration, delegation, and persistence.
 
 # Subtract Before You Add
 

@@ -1,11 +1,9 @@
 ---
 name: principle-sequence-verifiable-units
 description: "Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs. Break work into small units that each end in a verifiable state, check each before the next, and order delivery so the sequence proves itself to a reviewer."
-disable-model-invocation: true
 ---
 
-Codex host note: read `../../CODEX_ADAPTER.md` before following any Cursor-specific tool or UI instruction.
-
+Before following this workflow, read [the Codex runtime contract](../../CODEX.md).
 
 # Sequence work into verifiable units
 

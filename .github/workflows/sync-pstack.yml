@@ -1,0 +1,110 @@
+name: Track pstack upstream
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: pstack-upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  candidate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    outputs:
+      updated: ${{ steps.sync.outputs.updated }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check upstream and apply the Codex port
+        id: sync
+        shell: bash
+        run: |
+          result="$RUNNER_TEMP/pstack-sync.json"
+          status=0
+          node scripts/sync-pstack.mjs --apply --json > "$result" || status=$?
+          if [ -s "$result" ]; then
+            {
+              jq -r '"pstack \(.version) at `\(.commit)` · **\(.status)**\n"' "$result"
+              jq -r '.details // empty | split("\n")[] | "    " + .' "$result"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          [ "$status" -eq 0 ] || exit "$status"
+          echo "updated=$(jq -r '.status == "updated"' "$result")" >> "$GITHUB_OUTPUT"
+      - name: Rebuild the candidate
+        if: steps.sync.outputs.updated == 'true'
+        run: |
+          node scripts/generate-pstack-harness-trees.mjs
+          npm run generate:codex
+      - name: Package the candidate
+        if: steps.sync.outputs.updated == 'true'
+        run: |
+          git add -- pstack harness/pstack codex/pstack codex/plugins/pstack
+          git diff --cached --no-ext-diff --binary --full-index > "$RUNNER_TEMP/pstack.patch"
+          git diff --exit-code
+          test -s "$RUNNER_TEMP/pstack.patch"
+      - uses: actions/upload-artifact@v7
+        if: steps.sync.outputs.updated == 'true'
+        with:
+          name: pstack-update-candidate
+          path: ${{ runner.temp }}/pstack.patch
+          retention-days: 2
+
+  verify:
+    needs: candidate
+    if: needs.candidate.outputs.updated == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: pstack-update-candidate
+          path: ${{ runner.temp }}/pstack-update-candidate
+      - name: Apply the candidate snapshot
+        run: git apply --index --whitespace=nowarn "$RUNNER_TEMP/pstack-update-candidate/pstack.patch"
+      - uses: ./.github/actions/setup-plugin-checks
+      - run: npm ci && npm run check
+
+  publish:
+    needs: [candidate, verify]
+    if: needs.candidate.outputs.updated == 'true' && needs.verify.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v8
+        with:
+          name: pstack-update-candidate
+          path: ${{ runner.temp }}/pstack-update-candidate
+      - name: Publish the tested pstack snapshot
+        shell: bash
+        run: |
+          git apply --index --whitespace=nowarn \
+            --include='pstack/**' --include='harness/pstack/**' \
+            --include='codex/pstack/**' --include='codex/plugins/pstack/**' \
+            "$RUNNER_TEMP/pstack-update-candidate/pstack.patch"
+          git diff --cached --quiet -- codex/pstack/upstream.json && exit 1
+          version=$(jq -er '.version' codex/pstack/upstream.json)
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "chore(pstack): update upstream to $version"
+          git push origin HEAD:refs/heads/main

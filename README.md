@@ -1,6 +1,6 @@
 # Cursor Plugins for Codex
 
-把 Cursor 的插件目录整理成 Codex 可发现、可安装、可继续维护的 marketplace。仓库保留 Cursor 源插件，提供 Codex 生成器、宿主适配、完整测试和一套能从头复现的教程。
+仓库收录 608 个可在 Codex 安装的插件。其中 [pstack for Codex](#pstack-for-codex) 走独立的移植流程：保留最新 pstack 的工程方法，把任务路由、子代理、PR 监看和验证换成 Codex 上可运行的做法。
 
 ![Cursor Plugins for Codex marketplace 界面示意](docs/assets/marketplace-product.png)
 
@@ -13,10 +13,10 @@
 | 第一方插件 | 17 |
 | 第三方插件 | 591 |
 | 可生成 MCP 配置的第三方插件 | 590 |
-| pstack 完整测试用例 | 524 |
-| Codex 生成文件 | 3,232 |
+| pstack 上游版本 | [查看当前版本](codex/pstack/upstream.json) |
+| pstack for Codex（0.15.51） | 62 个 Skill、22 份 playbook、24 条工程原则 |
 
-生成器保留可复用的 Skills、MCP 端点、环境变量声明和许可证，再按 Codex 的 manifest 与插件目录生成独立安装包。pstack 已在本机 Codex CLI 0.180.0 中安装并启用。
+生成器保留可复用的 Skills、MCP 端点、环境变量声明和许可证，再按 Codex 的 manifest 与插件目录生成独立安装包。
 
 ## 架构
 
@@ -27,11 +27,11 @@
 | 层 | 主要内容 | 作用 |
 | --- | --- | --- |
 | Cursor 源目录 | `.cursor-plugin/marketplace.json`、17 个第一方插件、`third_party/` | 保留 marketplace 的权威清单和每个插件的原始内容 |
-| 生成器与适配 | `scripts/codex-marketplace.mjs`、`scripts/generate-codex-marketplace.mjs`、`codex/overrides/` | 转换 manifest 和 MCP 配置，放入 Codex 专用改写 |
+| 生成器与适配 | `scripts/codex-marketplace.mjs`、`scripts/pstack-codex.mjs`、`codex/pstack/` | 转换插件配置；单独维护 pstack 的 Codex 差异 |
 | Codex marketplace | `.agents/plugins/marketplace.json`、`codex/.agents/plugins/marketplace.json`、`codex/plugins/` | 根索引支持 GitHub sparse checkout；目录内索引支持本地开发安装 |
 | 验证与报告 | npm scripts、GitHub Actions、`codex/docs/portability-report.json` | 检查插件清单、生成结果、宿主适配和真实测试行为 |
 
-生成过程可重复：Cursor 源内容和 Codex override 是输入，生成器产出 marketplace 与插件包，`--check` 比较磁盘结果和重新生成的结果。`codex/plugins/` 是生成物；需要长期保留的 Codex 差异放在 `codex/overrides/plugins/`。
+`codex/plugins/` 是生成物。pstack 的输入是上游源码和 `codex/pstack/port.patch`，其他插件继续走通用转换器。`--check` 会重新生成内容并与仓库中提交的安装包逐文件比较。
 
 ### 源项目分析
 
@@ -79,11 +79,51 @@ Marketplace 是插件索引，manifest 描述包里的组件，Skill 提供工�
 | `grok-voice` | Grok realtime、语音输入和语音输出工程指南 |
 | `advisor` | 在关键检查点调用外部建议并记录判断 |
 
-### pstack：本地适配样本
+## pstack for Codex
 
-pstack 有 60 个 Skill、22 个 playbook 和 24 条工程原则。`poteto-mode` 是入口：它先识别任务，再选择 investigation、bug fix、feature、refactoring、verification 或 shipping 等流程，最后按阶段交给专门 Skill 完成。playbook 把目标拆成有先后关系的阶段，principle 记录根因分析、验证和交付等稳定方法，其余技能承担架构、并行任务、测试和形式化验证等具体工作。
+这版从 [ScriptedAlchemy 的 Codex 移植](https://github.com/ScriptedAlchemy/pstack-codex) 出发，把它锁定的上游 `0.15.36` 升到 [`0.15.51`](codex/pstack/upstream.json)。独立保留学习项目维护习惯的 `$automate-maintainer` 和 `$automate-team`，也带上最新版的 `$no-prose`、worker 交接说明、精简后的 `$reflect`，以及支持 TLC 和 Lean 4 的 `$statechart`。旧版 Orchestrate playbook 已随上游退役：多 PR 先用 Multi-phase plan 列清依赖，执行时再按顺序或并行推进。
 
-本项目为它保留原有工程方法，并增加 Codex adapter 和 `setup-pstack` Skill。适配将 Cursor 的 `Task`、询问工具、模型角色设置、rules 路径映射到 Codex 当前可用的 subagent、对话、默认模型配置和 `AGENTS.md` 工作方式。源目录 `pstack/` 仍供 Cursor 使用，Codex 版本由生成器和 override 产出。
+| 在 Codex 里做什么 | 入口和用法 |
+| --- | --- |
+| 修 bug、加功能、查回归 | `$poteto-mode` 选 playbook，列出步骤，再按需读取相应 Skill；其他任务照常使用 Codex |
+| 拆分任务或做独立复核 | 子代理收到工作范围、验收条件和 `worker.md`；并行写代码时各用自己的 Git worktree |
+| 调整不同角色的模型 | `$setup-pstack` 在 `~/.codex/pstack-models.md` 保存角色和推理预算；`inherit-parent` 继承当前会话 |
+| 查看 PR 进展 | Babysit 通过 `gh` 看冲突、审查和 CI；Shipping 负责单独的落地验证 |
+| 核对状态机或形式化证明 | `$statechart` 用 TLC 找 TLA+ 反例路径，或从 Lean 4 生成定理依赖和证明图 |
+| 给团队接入定时分诊 | Benny 提供轮询模板和去重记录；按[集成教程](codex/plugins/pstack/automations/benny/README.md)为指定仓库启用 |
+
+装好后新开一个 Codex 会话，试一条你能直接验收的任务：
+
+```text
+$poteto-mode 修复列表筛选后滚动位置跳回顶部的问题。
+先复现，再做最小修复。改完重跑同一个操作，并检查清空筛选的行为。
+```
+
+不确定选哪个 Skill，可以先用 `$poteto-help`。只想查一个模块为什么这样设计，可以直接用 `$why`；只想理解代码怎么跑，用 `$how`。
+
+### pstack 怎么跟上游更新
+
+```mermaid
+flowchart LR
+    A["检查 cursor/plugins 的 pstack 目录"] --> B{"源码有变化？"}
+    B -->|有| C["把 Codex 补丁合到新源码"]
+    C -->|合得上| D["重新打包并跑测试"]
+    D -->|通过| E["更新原仓库的 main"]
+    C -->|有冲突| F["Actions 记录冲突或失败原因"]
+    D -->|失败| F
+```
+
+GitHub Actions 每天检查一次，也能在 Actions 页手动运行 **Track pstack upstream**。跟踪器比较 `pstack/` 的 Git 目录版本，其他插件更新时不会触发重打包。新版本通过测试才会发到 `main`；碰到冲突或测试失败，线上安装包继续停在最近一次成功的版本。
+
+```bash
+node scripts/sync-pstack.mjs           # 只看上游有没有更新
+node scripts/sync-pstack.mjs --apply &&  # 将可合并的改动带到本地
+  node scripts/generate-pstack-harness-trees.mjs &&
+  npm run generate:codex &&
+  npm run check
+```
+
+维护时看三个位置：[上游版本记录](codex/pstack/upstream.json)、[Codex 补丁](codex/pstack/port.patch) 和[安装包的运行说明](codex/plugins/pstack/CODEX.md)。只想改 Codex 侧行为时，按[补丁维护步骤](codex/docs/pstack-codex-adapter.md#维护-codex-补丁)修改；改完重新打包，安装包会得到新的版本标识。
 
 ## 安装到 Codex
 
@@ -112,7 +152,7 @@ codex plugin remove pstack@cursor-plugins-codex
 codex plugin add pstack@cursor-plugins-codex
 ```
 
-本机 Codex CLI 0.180.0 已登记本地 `codex/` marketplace，pstack 当前为已安装、已启用状态。GitHub 根索引把插件路径指向 `codex/plugins/`，两条 sparse path 分别拉取索引和生成包；本地开发可以登记 `./codex`。
+GitHub 根索引把插件路径指向 `codex/plugins/`，两条 sparse path 分别拉取索引和生成包。本地开发可以从仓库根目录执行 `codex plugin marketplace add "$PWD/codex"`。
 
 ## 从 Cursor 移植插件
 
@@ -193,7 +233,7 @@ brew install node@24
 export PATH="$(brew --prefix node@24)/bin:$PATH"
 ```
 
-pstack 的完整测试还需要 Java 21、TLA+ TLC 1.7.4 和 Lean 4.34.1。状态机语料按 TLC 2.19 输出生成，Lean 证明语料固定为 v4.34.1；本地与 CI 使用相同版本：
+pstack 的完整测试还需要 Bun、Java 21、TLA+ TLC 1.7.4 和 Lean 4.34.1。Bun 用于 PR 监看器测试和类型检查，Lean 用于重跑证明语料。macOS 可以用 `brew install bun` 安装 Bun。
 
 ```bash
 brew install mise
@@ -217,14 +257,14 @@ npm ci
 npm run check
 ```
 
-`npm run check` 会依次检查 Codex 生成物、运行 marketplace 单元测试、验证 Cursor/Claude 插件清单、核对 pstack Claude Code 生成树，并运行 pstack 的 TypeScript、MCP/状态图及 TLC 测试。GitHub Actions 采用相同流程和固定 SHA-256 的 TLC jar。
+`npm run check` 检查 marketplace、生成包、上游更新合并、Cursor/Claude 清单和 Claude Code 生成树，并运行 pstack 的状态图、Lean、PR 监看、Benny、worktree 和本机桥接测试。GitHub Actions 跑同一组检查。
 
 ### 修改与重新生成
 
 | 要修改的内容 | 维护位置 | 命令 |
 | --- | --- | --- |
 | Cursor 源插件 | 顶层插件目录或 `third_party/<name>/` | `npm run generate:codex` |
-| Codex 专属差异 | `codex/overrides/plugins/<name>/` | `npm run generate:codex` |
+| pstack 的 Codex 差异 | `codex/pstack/port.patch` | `npm run generate:codex` |
 | marketplace 转换逻辑 | `scripts/codex-marketplace.mjs` | `npm test` |
 | pstack Claude Code 适配 | `pstack/` 与 `pstack/docs/harness/claude-code.md` | `node scripts/generate-pstack-harness-trees.mjs` |
 | Codex 文档 | 本 README 与 `codex/docs/` | `npm run check` |

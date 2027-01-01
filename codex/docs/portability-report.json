@@ -1590,12 +1590,6 @@
       ]
     },
     {
-      "plugin": "pstack",
-      "components": [
-        "agents"
-      ]
-    },
-    {
       "plugin": "ralph-loop",
       "components": [
         "hooks"

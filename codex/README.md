@@ -29,4 +29,4 @@ npm run generate:codex
 npm run check:generated
 ```
 
-每个第一方插件目录内的 `CODEX_ADAPTER.md` 说明其 Cursor 工作流在 Codex 中的对应方式。完整源项目分析与移植步骤见[仓库首页 README](../README.md)。
+一般第一方插件的 `CODEX_ADAPTER.md` 说明 Cursor 工作流在 Codex 中的对应方式。pstack 单独使用 [`CODEX.md`](plugins/pstack/CODEX.md)，移植方法和完整使用教程见[仓库首页](../README.md#pstack-for-codex)。

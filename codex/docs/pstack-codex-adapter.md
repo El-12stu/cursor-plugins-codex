@@ -1,29 +1,34 @@
-# pstack Codex 适配说明
+# pstack 在 Codex 里怎么跑
 
-pstack 保留原有 playbook、principle 和 Skill 的工程方法。此处说明这些流程在 Codex 中对应的工具与设置。
+完整安装步骤和用法在[仓库首页](../../README.md#pstack-for-codex)。Codex 需要遵循的工具、路径、权限和调度约定，跟着安装包一起放进 [CODEX.md](../plugins/pstack/CODEX.md)。
 
-## 工作流入口
+pstack 从 `$poteto-mode` 进入。入口根据任务选择 playbook，再读取这次需要的工程原则和 Skill。大多数 Skill 设为显式调用；用户直接点名，或由 playbook 读取。`$setup-pstack` 单独管理存放于 `~/.codex/pstack-models.md` 的角色模型和推理预算。
 
-- `poteto-mode` 根据任务目标选择 playbook；按要求读取 `skills/<name>/SKILL.md`。
-- playbook 中的 `Task` 由 Codex subagent 承担。委派说明应包含目标、工作范围、输入材料和验证方法。
-- playbook 中的 todo list 使用 Codex 当前界面的计划控制，逐阶段更新结果。
-- `AskQuestion` 对应直接向用户询问完成当前任务所需的信息。
-- `Grep` 和 `Glob` 对应 `rg` 或当前工作区的搜索能力。
+子代理第一步读工作协定 `worker.md`。代码编写和独立复核由不同角色承担；并行修改时分开 worktree。PR 监看通过 `gh` 查询，Benny 通过 Codex 调度与本地 ledger 维护进度。
 
-## 模型和并行任务
+上游目录 `pstack/` 保持原样，`codex/pstack/port.patch` 保留移植差异。更新时先按目录版本取新源码，再应用补丁、重新生成并运行检查。可以用[版本记录](../pstack/upstream.json)查看当前安装包基于上游哪一次提交。
 
-pstack 子代理默认继承当前 Codex 模型和 reasoning effort。`setup-pstack` Skill 可以查看 Codex 当前支持的设置，并配置 `[agents]` 默认值。Codex 的默认设置适用于子代理调用，不是按 playbook 角色分别保存的模型表。
+## 维护 Codex 补丁
 
-独立工作可以拆给多个 subagent；整合时汇总各自的验证结果，再由主任务统一检查交付物。
+从仓库根目录运行下面几步，在临时目录里展开上游源码和当前补丁：
 
-## 路径和宿主功能
+```bash
+repo="$PWD"
+port_workdir="$(mktemp -d)"
+cp -R pstack/. "$port_workdir/"
+cd "$port_workdir"
+git init -q
+git add -f -- .
+upstream_tree="$(git write-tree)"
+git apply --index --whitespace=nowarn "$repo/codex/pstack/port.patch"
+```
 
-| Cursor 内容 | Codex 中的位置或操作 |
-| --- | --- |
-| `.cursor/rules` 项目约定 | 项目根目录 `AGENTS.md` |
-| Cursor 用户设置 | Codex 用户设置 `~/.codex/config.toml` |
-| `agents/*.md` | 作为 Codex subagent 委派说明的参考 |
-| Cursor Automations、Bugbot 和 cloud agents | 映射到 Codex 中用途相同的自动化、审查及 subagent 工作流 |
-| Cursor Canvas | 使用 Codex 中适合该结果的文档或可视化方式 |
+在临时目录修改需要适配的文件。改完检查差异，再把补丁写回仓库：
 
-MCP 操作以 Codex 当前加载的服务工具及其参数为准。服务连接从插件 `.mcp.json` 读取；账户授权、token 环境变量和 tenant endpoint 按服务配置后即可供 pstack 工作流使用。
+```bash
+git add -f -- .
+git diff --cached "$upstream_tree"
+git diff --cached --binary --full-index --no-renames "$upstream_tree" > "$repo/codex/pstack/port.patch"
+cd "$repo"
+npm run generate:codex && npm run check
+```

@@ -1,11 +1,9 @@
 ---
 name: sharpen
-description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
-disable-model-invocation: true
+description: "Make a task deeper, not bigger, then rewrite the prompt. Use for $sharpen."
 ---
 
-Codex host note: read `../../CODEX_ADAPTER.md` before following any Cursor-specific tool or UI instruction.
-
+Before following this workflow, read [the Codex runtime contract](../../CODEX.md).
 
 I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:
 

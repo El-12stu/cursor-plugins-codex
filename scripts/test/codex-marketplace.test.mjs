@@ -99,8 +99,8 @@ test("the generated marketplace accounts for every source entry", () => {
   assert.equal(report.skippedCount, 10);
   assert.equal(pstackManifest.name, "pstack");
   assert.equal(pstackManifest.$schema, undefined);
-  assert.match(pstackSkill, /CODEX_ADAPTER\.md/);
-  assert.match(pstackSetup, /default model and reasoning effort/);
+  assert.match(pstackSkill, /CODEX\.md/);
+  assert.match(pstackSetup, /pstack-models\.md/);
   assert.equal(
     result.marketplace.plugins.length,
     report.firstPartyCount + report.thirdPartyCount,

@@ -5,6 +5,7 @@ import {
   statSync,
 } from "node:fs";
 import { basename, dirname, join, relative, resolve } from "node:path";
+import { buildPstackCodex } from "./pstack-codex.mjs";
 
 export const CODEX_MARKETPLACE_NAME = "cursor-plugins-codex";
 export const CODEX_PLUGIN_VERSION = "0.1.0";
@@ -266,6 +267,16 @@ function pluginReadme(entry, displayName, firstParty) {
 
 function addPackage(files, root, entry, sourcePath, firstParty, report) {
   const outputPath = `plugins/${entry.name}`;
+  if (entry.name === "pstack" && firstParty) {
+    for (const [path, file] of buildPstackCodex(root)) files.set(`${outputPath}/${path}`, file);
+    report.firstPartyPackages.push(entry.name);
+    return {
+      name: entry.name,
+      source: { source: "local", path: `./${outputPath}` },
+      policy: { installation: "AVAILABLE", authentication: "ON_USE" },
+      category: "Developer Tools",
+    };
+  }
   const cursorManifestPath = join(sourcePath, ".cursor-plugin", "plugin.json");
   const sourcePlugin = existsSync(cursorManifestPath)
     ? readJson(cursorManifestPath)
@@ -293,13 +304,6 @@ function addPackage(files, root, entry, sourcePath, firstParty, report) {
   );
 
   if (firstParty) {
-    const sourceAdapter = entry.name === "pstack"
-      ? join(root, "codex", "docs", "pstack-codex-adapter.md")
-      : join(root, "codex", "docs", "codex-host-adapter.md");
-    files.set(`${outputPath}/CODEX_ADAPTER.md`, {
-      bytes: readFileSync(sourceAdapter),
-      mode: 0o644,
-    });
     addText(files, `${outputPath}/README.md`, pluginReadme(entry, displayName, true));
     for (const directory of ["agents", "docs"]) {
       addSourceTree(files, join(sourcePath, directory), `${outputPath}/${directory}`);

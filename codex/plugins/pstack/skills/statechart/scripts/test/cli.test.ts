@@ -143,14 +143,11 @@ const launcherTools = () => {
 };
 
 const linkedLauncher = () => {
-  const links = fs.mkdtempSync(
-    path.join(fs.realpathSync(os.tmpdir()), "statechart-links-"),
-  );
-  const target = fs.realpathSync(launcher);
+  const links = fs.mkdtempSync(path.join(os.tmpdir(), "statechart-links-"));
   const [first, second] = [path.join(links, "a"), path.join(links, "b")];
   fs.mkdirSync(first);
   fs.mkdirSync(second);
-  fs.symlinkSync(path.relative(second, target), path.join(second, "statechart"));
+  fs.symlinkSync(path.relative(second, launcher), path.join(second, "statechart"));
   fs.symlinkSync(path.join(second, "statechart"), path.join(first, "statechart"));
   return path.join(first, "statechart");
 };
@@ -485,7 +482,7 @@ for (const signal of ["SIGINT", "SIGTERM"] satisfies NodeJS.Signals[]) {
     { timeout: 60_000 },
     () =>
       signalWhile(signal, () => ({
-        dir: gridCase(300),
+        dir: gridCase(150),
         reached: (parent) => {
           for (const f of fs.readdirSync(parent, { recursive: true, encoding: "utf8" }))
             if (

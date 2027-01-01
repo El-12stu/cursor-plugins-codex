@@ -9,10 +9,11 @@
     "generate:codex": "node scripts/generate-codex-marketplace.mjs",
     "check:generated": "node scripts/generate-codex-marketplace.mjs --check",
     "test": "node --test scripts/test/*.mjs",
-    "test:pstack": "node --disable-warning=ExperimentalWarning --test pstack/skills/*/scripts/test/*.test.ts",
+    "test:pstack": "node scripts/test-pstack.mjs",
+    "test:pstack-codex": "node --test codex/plugins/pstack/automations/benny/scripts/ledger.test.mjs codex/plugins/pstack/skills/*/scripts/*.test.mjs && node scripts/test-pstack-watch-pr.mjs",
     "validate": "node scripts/validate-plugins.mjs",
     "check:harness": "node scripts/generate-pstack-harness-trees.mjs --check",
-    "check": "npm run check:generated && npm test && npm run validate && npm run check:harness && npm run test:pstack"
+    "check": "npm run check:generated && npm test && npm run validate && npm run check:harness && npm run test:pstack && npm run test:pstack-codex"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

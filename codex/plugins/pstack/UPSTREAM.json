@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/cursor/plugins.git",
+  "subdirectory": "pstack",
+  "commit": "6806285baa693aa11896f68bdb1b9d12d54ff779",
+  "tree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363",
+  "version": "0.15.51",
+  "reference": {
+    "repository": "https://github.com/ScriptedAlchemy/pstack-codex",
+    "commit": "7f3b75256df824ca84a9b76b6bc202b967a221c2",
+    "upstreamVersion": "0.15.36"
+  }
+}

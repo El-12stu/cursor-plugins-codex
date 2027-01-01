@@ -1,10 +1,8 @@
 ---
 name: bro
 description: Restate the last message in plain human language, with no jargon.
-disable-model-invocation: true
 ---
 
-Codex host note: read `../../CODEX_ADAPTER.md` before following any Cursor-specific tool or UI instruction.
-
+Before following this workflow, read [the Codex runtime contract](../../CODEX.md). It defines plugin paths, model configuration, delegation, and persistence.
 
 Restate your last message. Stop using jargon and speak coherently. State it more simply and concisely, like one human talking to another.
