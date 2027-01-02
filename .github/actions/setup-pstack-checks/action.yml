@@ -1,5 +1,5 @@
 name: Set up PStack checks
-description: Install the runtimes used by PStack for Codex validation.
+description: Install the runtimes used by PStack4Codex validation.
 runs:
   using: composite
   steps:

@@ -3,11 +3,11 @@ import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const MARKETPLACE = "pstack-for-codex";
+const MARKETPLACE = "pstack4codex";
 const PLUGIN = `pstack@${MARKETPLACE}`;
-const REPOSITORY = "https://github.com/El-12stu/pstack-for-codex.git";
+const REPOSITORY = "https://github.com/El-12stu/pstack4codex.git";
 const MANIFEST = "codex/plugins/pstack/.codex-plugin/plugin.json";
-const PUBLISHED = "https://raw.githubusercontent.com/El-12stu/pstack-for-codex/refs/heads/main/" + MANIFEST;
+const PUBLISHED = "https://raw.githubusercontent.com/El-12stu/pstack4codex/refs/heads/main/" + MANIFEST;
 
 function version(manifest) {
   if (manifest.name !== "pstack" || typeof manifest.version !== "string" ||

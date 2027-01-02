@@ -6,7 +6,7 @@ label=io.github.el-12stu.pstack-codex-update
 domain="gui/$(id -u)"
 state="$HOME/Library/Application Support/pstack-codex"
 plist="$HOME/Library/LaunchAgents/$label.plist"
-marketplace=pstack-for-codex
+marketplace=pstack4codex
 
 case "${1:-}" in
   --stop-follow)
@@ -29,7 +29,7 @@ esac
 node=$(command -v node)
 codex=$(command -v codex)
 if [ "${1:-}" = --follow ]; then
-  "$codex" plugin marketplace add El-12stu/pstack-for-codex \
+  "$codex" plugin marketplace add El-12stu/pstack4codex \
     --sparse .agents/plugins --sparse codex/plugins
 else
   "$node" "$root/scripts/generate-pstack-codex.mjs" --check

@@ -1,17 +1,17 @@
-# PStack for Codex
+# PStack4Codex
 
-这里是 PStack for Codex 的插件包和 marketplace 入口。仓库只发布一个插件：把 Cursor 官方 PStack 的工程工作流适配到 Codex。
+这里是 PStack4Codex 的插件包和 marketplace 入口。仓库只发布一个插件：把 Cursor 官方 PStack 的工程工作流适配到 Codex。
 
 完整的功能介绍、架构图、自动跟踪流程和本机安装说明见[仓库首页 README](../README.md)。
 
 ## 安装
 
 ```bash
-codex plugin marketplace add El-12stu/pstack-for-codex \
+codex plugin marketplace add El-12stu/pstack4codex \
   --sparse .agents/plugins \
-  --sparse codex/plugins
-codex plugin add pstack@pstack-for-codex
-codex plugin list --marketplace pstack-for-codex
+  --sparse codex/plugins && \
+codex plugin add pstack@pstack4codex
+codex plugin list --marketplace pstack4codex
 ```
 
 ## 本地开发

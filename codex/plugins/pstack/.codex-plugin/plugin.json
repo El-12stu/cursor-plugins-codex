@@ -1,13 +1,13 @@
 {
   "name": "pstack",
-  "version": "0.15.51+codex.defc4895e1ba.cb7b04459465",
+  "version": "0.15.51+codex.defc4895e1ba.3eaced832308",
   "description": "Rigorous engineering workflows for writing less, higher-quality code, ported from Lauren Tan's Cursor pstack plugin.",
   "author": {
     "name": "Lauren Tan",
     "url": "https://github.com/cursor/plugins/tree/main/pstack"
   },
-  "homepage": "https://github.com/El-12stu/pstack-for-codex",
-  "repository": "https://github.com/El-12stu/pstack-for-codex",
+  "homepage": "https://github.com/El-12stu/pstack4codex",
+  "repository": "https://github.com/El-12stu/pstack4codex",
   "license": "MIT",
   "keywords": [
     "pstack",
@@ -32,7 +32,7 @@
       "Workflows",
       "Code Review"
     ],
-    "websiteURL": "https://github.com/El-12stu/pstack-for-codex",
+    "websiteURL": "https://github.com/El-12stu/pstack4codex",
     "defaultPrompt": [
       "$pstack:poteto-mode Use this workflow for my engineering task.",
       "$pstack:setup-pstack Configure the Codex model roles.",

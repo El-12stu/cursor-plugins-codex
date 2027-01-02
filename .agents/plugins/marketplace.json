@@ -1,7 +1,7 @@
 {
-  "name": "pstack-for-codex",
+  "name": "pstack4codex",
   "interface": {
-    "displayName": "PStack for Codex"
+    "displayName": "PStack4Codex"
   },
   "plugins": [
     {

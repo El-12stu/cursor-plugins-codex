@@ -16,7 +16,7 @@ import { buildPstackCodex, readPstackFiles } from "./pstack-codex.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const CODEX_ROOT = join(ROOT, "codex");
-const MARKETPLACE_NAME = "pstack-for-codex";
+const MARKETPLACE_NAME = "pstack4codex";
 const COMMAND = "node scripts/generate-pstack-codex.mjs";
 const STATS_START = "<!-- pstack-generated-stats:start -->";
 const STATS_END = "<!-- pstack-generated-stats:end -->";
@@ -40,7 +40,7 @@ function onDisk(path) {
 function buildMarketplace() {
   return {
     name: MARKETPLACE_NAME,
-    interface: { displayName: "PStack for Codex" },
+    interface: { displayName: "PStack4Codex" },
     plugins: [{
       name: "pstack",
       source: { source: "local", path: "./codex/plugins/pstack" },
@@ -109,11 +109,11 @@ function check(expected, marketplace, pluginFiles) {
 
   if (drift.length) {
     for (const path of drift.slice(0, 30)) console.log(path);
-    console.log(`PStack for Codex is out of date. Run \`${COMMAND}\` and review the result.`);
+    console.log(`PStack4Codex is out of date. Run \`${COMMAND}\` and review the result.`);
     process.exitCode = 1;
     return;
   }
-  console.log(`PStack for Codex is current: ${expected.size} plugin files, one marketplace entry.`);
+  console.log(`PStack4Codex is current: ${expected.size} plugin files, one marketplace entry.`);
 }
 
 const pluginFiles = buildPstackCodex(ROOT);
@@ -137,5 +137,5 @@ if (process.argv.includes("--check")) {
   }
   mkdirSync(dirname(rootMarketplacePath), { recursive: true });
   writeFileSync(rootMarketplacePath, `${JSON.stringify(marketplace, null, 2)}\n`);
-  console.log(`Generated PStack for Codex from ${pluginFiles.size} source files and refreshed README stats.`);
+  console.log(`Generated PStack4Codex from ${pluginFiles.size} source files and refreshed README stats.`);
 }

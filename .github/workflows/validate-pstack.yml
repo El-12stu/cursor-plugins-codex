@@ -1,4 +1,4 @@
-name: Validate PStack for Codex
+name: Validate PStack4Codex
 
 on:
   push:

@@ -1,10 +1,12 @@
-# PStack for Codex
+# PStack4Codex
 
-把 Cursor 官方 PStack 的工程工作流带进 Codex，并持续跟踪上游变化。
+把 Cursor 官方 PStack 的工程工作流带进 Codex，整理成一套可以直接安装和使用的原生插件。
 
-PStack 通过任务路由、playbook、工程原则和专门 Skill，把“理解问题、实现、验证、交付”连成一套可以反复使用的工程流程。这个仓库保留 PStack 的上游内容，维护 Codex 运行所需的适配，并把它作为一个原生 Codex 插件发布。
+这事儿得从“土豆姐”[Lauren Tan（@poteto）](https://x.com/poteto)说起。她把自己做工程时反复使用的方法整理成了 [PStack](https://github.com/cursor/plugins/tree/main/pstack)：先由 `poteto-mode` 判断任务，再挑合适的 Playbook，调用专门的 Skill，并用工程原则把实现和验证串起来。它想解决的不是让 AI 写更多代码，而是少走弯路、交付更容易检查的结果。
 
-![PStack for Codex 的上游、Codex 适配、自动验证与本机安装架构](docs/architecture/pstack-context.png)
+我们受这套方法启发，把 PStack 接到了 Codex：保留它的工作流程、Playbooks 和工程原则，再把 Cursor 专属的运行约定改成 Codex 的插件、Skill 和 subagent 用法。
+
+![PStack4Codex 的上游、Codex 适配、自动验证与本机安装架构](docs/architecture/pstack-context.png)
 
 ## 当前版本
 
@@ -12,7 +14,7 @@ PStack 通过任务路由、playbook、工程原则和专门 Skill，把“理�
 | 项目 | 当前状态 |
 | --- | --- |
 | Cursor 官方 PStack | `0.15.51` |
-| Codex 插件 | `0.15.51+codex.defc4895e1ba.cb7b04459465` |
+| Codex 插件 | `0.15.51+codex.defc4895e1ba.3eaced832308` |
 | Skills | 上游 60 个，Codex 发行包 62 个 |
 | Playbooks | 22 个 |
 | 工程原则 | 24 个 |
@@ -56,7 +58,7 @@ $pstack:poteto-mode 修复列表筛选后滚动位置跳回顶部的问题。
 
 适配依据、文件边界和维护方法见 [`codex/docs/pstack-codex-adapter.md`](codex/docs/pstack-codex-adapter.md)。
 
-## 上游更新如何发布
+## 上游更新如何进入项目
 
 ![从 Cursor 官方 PStack 到本机 Codex 的更新时序](docs/architecture/pstack-update.png)
 
@@ -75,18 +77,23 @@ GitHub Actions 每 5 分钟检查 Cursor 官方 `cursor/plugins` 仓库中的 `p
 需要 Git、Node.js 22 或更新版本，以及支持 `codex plugin` 命令的 Codex。
 
 ```bash
-codex plugin marketplace add El-12stu/pstack-for-codex \
+codex plugin marketplace add El-12stu/pstack4codex \
   --sparse .agents/plugins \
-  --sparse codex/plugins
-codex plugin add pstack@pstack-for-codex
-codex plugin list --marketplace pstack-for-codex
+  --sparse codex/plugins && \
+codex plugin add pstack@pstack4codex
+```
+
+装好后开一个新的 Codex 任务，就可以调用 `$pstack:poteto-mode`。检查安装状态：
+
+```bash
+codex plugin list --marketplace pstack4codex
 ```
 
 在本机检出中开发或验证时：
 
 ```bash
-git clone https://github.com/El-12stu/pstack-for-codex.git
-cd pstack-for-codex
+git clone https://github.com/El-12stu/pstack4codex.git
+cd pstack4codex
 ./scripts/install-pstack.sh
 ```
 

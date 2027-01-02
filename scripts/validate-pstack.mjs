@@ -7,7 +7,7 @@ import Ajv from "ajv";
 import addFormats from "ajv-formats";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const REPOSITORY = "https://github.com/El-12stu/pstack-for-codex";
+const REPOSITORY = "https://github.com/El-12stu/pstack4codex";
 const loadJSON = (path) => JSON.parse(readFileSync(path, "utf8"));
 const marketplacePath = resolve(ROOT, ".agents/plugins/marketplace.json");
 const sourceManifestPath = resolve(ROOT, "pstack/.cursor-plugin/plugin.json");
@@ -29,7 +29,7 @@ if (!validateSource(sourceManifest)) {
     errors.push(`pstack/.cursor-plugin/plugin.json ${error.instancePath || "/"}: ${error.message}`);
   }
 }
-if (marketplace.name !== "pstack-for-codex") errors.push("marketplace name must be pstack-for-codex");
+if (marketplace.name !== "pstack4codex") errors.push("marketplace name must be pstack4codex");
 if (marketplace.plugins?.length !== 1 || marketplace.plugins[0]?.name !== "pstack") {
   errors.push("marketplace must expose exactly the pstack plugin");
 } else if (marketplace.plugins[0].source?.path !== "./codex/plugins/pstack") {
@@ -43,7 +43,7 @@ if (codexManifest.name !== "pstack" || typeof codexManifest.version !== "string"
   errors.push("generated Codex manifest does not match the pinned upstream version");
 }
 if (codexManifest.repository !== REPOSITORY || codexManifest.homepage !== REPOSITORY) {
-  errors.push("generated Codex manifest does not point to the PStack for Codex repository");
+  errors.push("generated Codex manifest does not point to the PStack4Codex repository");
 }
 
 const publishedPlugins = readdirSync(resolve(ROOT, "codex/plugins"));
@@ -60,4 +60,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`PStack for Codex ${codexManifest.version} validated; the marketplace contains one plugin.`);
+console.log(`PStack4Codex ${codexManifest.version} validated; the marketplace contains one plugin.`);

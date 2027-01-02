@@ -10,7 +10,7 @@ const ENTRY = /^skills\/([a-z0-9-]+)\/SKILL\.md$/;
 const NOTE = "Before following this workflow, read [the Codex runtime contract](../../CODEX.md).";
 const CURSOR_METADATA = /^(?:disable-model-invocation|mode|reminder|icon|color):.*\n/gm;
 const CODEX_ADDITIONS = ["automate-maintainer", "automate-team"];
-const CODEX_REPOSITORY = "https://github.com/El-12stu/pstack-for-codex";
+const CODEX_REPOSITORY = "https://github.com/El-12stu/pstack4codex";
 const CURSOR_RUNTIME = /(?:~\/\.cursor\/|\.cursor\/(?:rules|skills|agents)\/|agent-transcripts\/|cloud_base_branch|run_in_background:\s*true|CURSOR_PLUGIN_ROOT)/;
 
 export function readPstackFiles(directory, prefix = "") {
@@ -107,12 +107,6 @@ export function buildPstackCodex(root) {
     "$pstack:arena Compare independent approaches to this change.",
   ];
   add(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
-  for (const [path, file] of files) {
-    if (!/\.(?:json|md)$/.test(path)) continue;
-    const text = file.bytes.toString("utf8");
-    const updated = text.replaceAll("cursor-plugins-codex", "pstack-for-codex");
-    if (updated !== text) files.set(path, { ...file, bytes: Buffer.from(updated) });
-  }
   const hash = createHash("sha256");
   for (const path of [...files.keys()].sort()) {
     const { mode, bytes } = files.get(path);

@@ -14,9 +14,10 @@ test("pstack ships the latest router, bundled tools and explicit invocation", ()
   const pin = JSON.parse(text("UPSTREAM.json"));
   const manifest = JSON.parse(text(".codex-plugin/plugin.json"));
   assert.ok(manifest.version.startsWith(`${pin.version}+codex.`));
-  assert.equal(manifest.repository, "https://github.com/El-12stu/pstack-for-codex");
-  assert.equal(manifest.homepage, "https://github.com/El-12stu/pstack-for-codex");
-  assert.doesNotMatch(text("README.md"), /El-12stu\/cursor-plugins-codex/);
+  const repository = "https://github.com/El-12stu/pstack4codex";
+  assert.equal(manifest.repository, repository);
+  assert.equal(manifest.homepage, repository);
+  assert.match(text("README.md"), /El-12stu\/pstack4codex/);
   assert.match(JSON.parse(text(".codex-plugin/plugin.json")).interface.defaultPrompt[0], /^\$pstack:poteto-mode /);
   assert.match(text("README.md"), /\$pstack:poteto-mode this pr/);
   assert.match(text("skills/poteto-help/SKILL.md"), /Type \$pstack:poteto-help/);

@@ -1,6 +1,6 @@
 # pstack 在 Codex 里怎么跑
 
-完整安装步骤和用法在[仓库首页](../../README.md#pstack-for-codex)。Codex 需要遵循的工具、路径、权限和调度约定，跟着安装包一起放进 [CODEX.md](../plugins/pstack/CODEX.md)。
+完整安装步骤和用法在[仓库首页](../../README.md#pstack4codex)。Codex 需要遵循的工具、路径、权限和调度约定，跟着安装包一起放进 [CODEX.md](../plugins/pstack/CODEX.md)。
 
 pstack 从 `$pstack:poteto-mode` 进入。入口根据任务选择 playbook，再读取这次需要的工程原则和 Skill。大多数 Skill 设为显式调用；用户直接点名，或由 playbook 读取。`$pstack:setup-pstack` 单独管理存放于 `~/.codex/pstack-models.md` 的角色模型和推理预算。
 
