@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "sitework-by-sourcy": {
-      "type": "http",
-      "url": "https://mcp.siteworkbysourcy.com/mcp"
-    }
-  }
-}

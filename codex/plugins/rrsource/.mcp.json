@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "rrsource": {
-      "type": "http",
-      "url": "https://rrsource.com/api/mcp"
-    }
-  }
-}

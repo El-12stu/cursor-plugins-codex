@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "okrs-tool": {
-      "type": "http",
-      "url": "https://go.okrstool.com/api/public/mcp-v2"
-    }
-  }
-}

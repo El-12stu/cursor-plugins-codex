@@ -15,9 +15,9 @@ fork it. improve it. make it yours. PRs are welcome!
 ## install
 
 ```bash
-codex plugin marketplace add El-12stu/cursor-plugins-codex \
+codex plugin marketplace add El-12stu/pstack-for-codex \
   --sparse .agents/plugins --sparse codex/plugins
-codex plugin add pstack@cursor-plugins-codex
+codex plugin add pstack@pstack-for-codex
 ```
 
 Start a new Codex task after installation. Personas are loaded from bundled instructions; optional custom-agent templates are not automatically registered by the plugin manifest. See [the runtime contract](CODEX.md) for host prerequisites and behavioral differences.

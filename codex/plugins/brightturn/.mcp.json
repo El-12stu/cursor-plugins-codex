@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "brightturn": {
-      "type": "http",
-      "url": "https://brightturn.app/mcp"
-    }
-  }
-}

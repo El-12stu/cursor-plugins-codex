@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "smartsheet": {
-      "type": "http",
-      "url": "https://mcp.smartsheet.com",
-      "bearer_token_env_var": "SMARTSHEET_API_TOKEN"
-    }
-  }
-}

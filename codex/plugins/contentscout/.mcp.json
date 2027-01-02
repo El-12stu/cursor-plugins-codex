@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "contentscout": {
-      "type": "http",
-      "url": "https://app.contentscout.co/api/mcp"
-    }
-  }
-}

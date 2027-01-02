@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "take": {
-      "type": "http",
-      "url": "https://aivideoeditor.co/mcp"
-    }
-  }
-}

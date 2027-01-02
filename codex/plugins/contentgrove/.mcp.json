@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "contentgrove": {
-      "type": "http",
-      "url": "https://app.contentgrove.io/api/mcp"
-    }
-  }
-}

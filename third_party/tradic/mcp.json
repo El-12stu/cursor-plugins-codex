@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "tradic": {
-      "type": "http",
-      "url": "https://app.tradicapp.com/mcp-grok"
-    }
-  }
-}

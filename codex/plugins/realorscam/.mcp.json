@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "realorscam": {
-      "type": "http",
-      "url": "https://realorscam.ai/mcp"
-    }
-  }
-}

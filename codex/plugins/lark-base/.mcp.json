@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "lark-base": {
-      "type": "http",
-      "url": "https://api.cursor.com/rest-mcp/lark-base/mcp"
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "pikzels": {
-      "type": "http",
-      "url": "https://api.pikzels.com/mcp"
-    }
-  }
-}

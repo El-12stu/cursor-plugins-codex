@@ -30,5 +30,5 @@ git add -f -- .
 git diff --cached "$upstream_tree"
 git diff --cached --binary --full-index --no-renames "$upstream_tree" > "$repo/codex/pstack/port.patch"
 cd "$repo"
-npm run generate:codex && npm run check
+npm run generate:pstack && npm run check
 ```

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "get-carvis": {
-      "type": "http",
-      "url": "https://mcp.getcarvis.com/mcp"
-    }
-  }
-}

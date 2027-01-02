@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "3dstudio": {
-      "type": "http",
-      "url": "https://app.3dstudio.co/api/mcp/auth"
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "superset": {
-      "type": "http",
-      "url": "https://www.supersetapp.com/api/mcp"
-    }
-  }
-}

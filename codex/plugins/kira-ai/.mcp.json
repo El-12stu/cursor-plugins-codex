@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "kira-ai": {
-      "type": "http",
-      "url": "https://app.getkira.com/mcp?auth=oauth"
-    }
-  }
-}

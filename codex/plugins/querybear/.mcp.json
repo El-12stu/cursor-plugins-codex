@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "querybear": {
-      "type": "http",
-      "url": "https://mcp.querybear.com/mcp"
-    }
-  }
-}

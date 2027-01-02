@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "primed-systems": {
-      "type": "http",
-      "url": "https://audit.primed.so/mcp"
-    }
-  }
-}

@@ -1,0 +1,33 @@
+name: Validate PStack for Codex
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    paths:
+      - ".agents/plugins/marketplace.json"
+      - "pstack/**"
+      - "codex/**"
+      - "docs/**"
+      - "README.md"
+      - "package.json"
+      - "package-lock.json"
+      - "scripts/**"
+      - ".github/actions/setup-pstack-checks/**"
+      - ".github/workflows/validate-pstack.yml"
+      - ".github/workflows/sync-pstack.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ./.github/actions/setup-pstack-checks
+
+      - name: Install dependencies and run PStack checks
+        run: npm ci && npm run check

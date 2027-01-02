@@ -43,13 +43,11 @@ jobs:
           echo "updated=$(jq -r '.status == "updated"' "$result")" >> "$GITHUB_OUTPUT"
       - name: Rebuild the candidate
         if: steps.sync.outputs.updated == 'true'
-        run: |
-          node scripts/generate-pstack-harness-trees.mjs
-          npm run generate:codex
+        run: npm run generate:pstack
       - name: Package the candidate
         if: steps.sync.outputs.updated == 'true'
         run: |
-          git add -- pstack harness/pstack codex/pstack codex/plugins/pstack
+          git add -- README.md pstack codex/pstack codex/plugins/pstack .agents/plugins/marketplace.json
           git diff --cached --no-ext-diff --binary --full-index > "$RUNNER_TEMP/pstack.patch"
           git diff --exit-code
           test -s "$RUNNER_TEMP/pstack.patch"
@@ -77,7 +75,7 @@ jobs:
           path: ${{ runner.temp }}/pstack-update-candidate
       - name: Apply the candidate snapshot
         run: git apply --index --whitespace=nowarn "$RUNNER_TEMP/pstack-update-candidate/pstack.patch"
-      - uses: ./.github/actions/setup-plugin-checks
+      - uses: ./.github/actions/setup-pstack-checks
       - run: npm ci && npm run check
 
   publish:
@@ -99,8 +97,9 @@ jobs:
         shell: bash
         run: |
           git apply --index --whitespace=nowarn \
-            --include='pstack/**' --include='harness/pstack/**' \
-            --include='codex/pstack/**' --include='codex/plugins/pstack/**' \
+            --include='pstack/**' --include='codex/pstack/**' \
+            --include='codex/plugins/pstack/**' --include='.agents/plugins/marketplace.json' \
+            --include='README.md' \
             "$RUNNER_TEMP/pstack-update-candidate/pstack.patch"
           git diff --cached --quiet -- codex/pstack/upstream.json && exit 1
           version=$(jq -er '.version' codex/pstack/upstream.json)

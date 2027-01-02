@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "smb-listings": {
-      "type": "http",
-      "url": "https://smblistings.ai/api/mcp"
-    }
-  }
-}

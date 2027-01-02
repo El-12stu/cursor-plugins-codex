@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "noise": {
-      "type": "http",
-      "url": "https://api.bringnoise.com/mcp"
-    }
-  }
-}

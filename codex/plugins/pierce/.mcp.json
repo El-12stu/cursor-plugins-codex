@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "pierce": {
-      "type": "http",
-      "url": "https://hirepierce.com/api/mcp/apps"
-    }
-  }
-}

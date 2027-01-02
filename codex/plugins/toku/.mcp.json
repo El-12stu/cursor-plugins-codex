@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "toku": {
-      "type": "http",
-      "url": "https://api.toku.com/mcp"
-    }
-  }
-}

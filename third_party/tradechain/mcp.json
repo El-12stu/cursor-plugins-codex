@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "tradechain": {
-      "type": "http",
-      "url": "https://www.trade-chain.xyz/api/mcp/public"
-    }
-  }
-}

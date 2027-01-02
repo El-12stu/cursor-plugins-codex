@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "depthcarve": {
-      "type": "http",
-      "url": "https://depthcarve.com/api/mcp"
-    }
-  }
-}

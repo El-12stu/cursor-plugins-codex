@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "heritage-passport": {
-      "type": "http",
-      "url": "https://www.heritagepassport.co/mcp?src=grok"
-    }
-  }
-}

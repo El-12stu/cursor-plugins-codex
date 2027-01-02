@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "trellodial": {
-      "type": "http",
-      "url": "https://app.trellodial.com/api/mcp"
-    }
-  }
-}

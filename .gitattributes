@@ -1,3 +1,2 @@
-harness/pstack/** linguist-generated=true
 codex/plugins/pstack/** linguist-generated=true
 codex/pstack/port.patch whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab

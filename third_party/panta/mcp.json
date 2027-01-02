@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "panta": {
-      "type": "http",
-      "url": "https://withpanta.com/mcp"
-    }
-  }
-}

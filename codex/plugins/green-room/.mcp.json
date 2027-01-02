@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "green-room": {
-      "type": "http",
-      "url": "https://app.getgreenroom.net/mcp"
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "sally-by-norscout": {
-      "type": "http",
-      "url": "https://sally.norscout.com/mcp"
-    }
-  }
-}

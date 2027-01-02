@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "zolt-ai": {
-      "type": "http",
-      "url": "https://app.getzolt.ai/api/mcp"
-    }
-  }
-}

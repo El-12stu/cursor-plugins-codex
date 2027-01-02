@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "clickmassa": {
-      "type": "http",
-      "url": "https://mcp.mensagem.dev/mcp"
-    }
-  }
-}

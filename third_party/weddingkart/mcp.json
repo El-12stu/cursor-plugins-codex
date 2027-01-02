@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "weddingkart": {
-      "type": "http",
-      "url": "https://mcp.weddingkart.co/mcp"
-    }
-  }
-}

@@ -4,7 +4,7 @@ import { updatePstackInstall } from "../update-pstack-install.mjs";
 
 const old = "0.15.50+codex.123456789abc.123456789abc";
 const next = "0.15.51+codex.143456789abc.123456789abc";
-const id = "pstack@cursor-plugins-codex";
+const id = "pstack@pstack-for-codex";
 
 function fixture({ installed = old, checkout = next, enabled = true, remote = true } = {}) {
   const root = "/codex/cache/marketplace";
@@ -17,17 +17,17 @@ function fixture({ installed = old, checkout = next, enabled = true, remote = tr
     },
     command(...args) {
       switch (args.join(" ")) {
-        case "list --marketplace cursor-plugins-codex":
+        case "list --marketplace pstack-for-codex":
           return { installed: [{ pluginId: id, installed: true, enabled, version: installed }] };
         case "marketplace list":
           return { marketplaces: [{
-            name: "cursor-plugins-codex", root,
+            name: "pstack-for-codex", root,
             marketplaceSource: {
-              source: "https://github.com/El-12stu/cursor-plugins-codex.git",
+              source: "https://github.com/El-12stu/pstack-for-codex.git",
               sourceType: remote ? "git" : "local",
             },
           }] };
-        case "marketplace upgrade cursor-plugins-codex":
+        case "marketplace upgrade pstack-for-codex":
           mutations.push("upgrade");
           return { upgradedRoots: [root], errors: [] };
         case `add ${id}`:

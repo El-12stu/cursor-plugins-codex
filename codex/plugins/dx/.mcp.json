@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "dx": {
-      "type": "http",
-      "url": "https://dxmcp.com/mcp"
-    }
-  }
-}

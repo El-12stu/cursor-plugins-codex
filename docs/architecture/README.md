@@ -1,6 +1,6 @@
-# 重新生成架构图
+# 架构图
 
-首页嵌入 PNG，Mermaid 源文件与图片放在一起。修改图后，从仓库根目录渲染并检查文字和连线：
+主 README 展示上游关系、任务运行和自动更新三张图。每张图的 Mermaid 源码与 PNG 放在同一目录。修改源码后，从仓库根目录重新渲染，再检查文字和连线：
 
 ```bash
 for source in docs/architecture/pstack-*.mmd; do
@@ -9,4 +9,4 @@ for source in docs/architecture/pstack-*.mmd; do
 done
 ```
 
-如果机器已经安装 Chrome，可以设置 `PUPPETEER_EXECUTABLE_PATH` 指向它并用 `PUPPETEER_SKIP_DOWNLOAD=true` 跳过 Puppeteer 的浏览器下载。中文缺字时，先安装系统中文字体再渲染。
+机器已有 Chrome 时，可以设置 `PUPPETEER_EXECUTABLE_PATH` 并用 `PUPPETEER_SKIP_DOWNLOAD=true` 跳过 Puppeteer 的浏览器下载。中文缺字时，安装系统中文字体后再渲染。

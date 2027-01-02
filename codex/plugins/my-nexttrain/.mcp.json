@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "my-nexttrain": {
-      "type": "http",
-      "url": "https://mcp.mynexttrain.app/mcp"
-    }
-  }
-}

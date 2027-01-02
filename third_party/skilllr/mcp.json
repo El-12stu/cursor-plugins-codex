@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "skilllr": {
-      "type": "http",
-      "url": "https://skilllr.com/api/mcp"
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "auction-scout": {
-      "type": "http",
-      "url": "https://portal-api.auctionscout.app/mcp"
-    }
-  }
-}

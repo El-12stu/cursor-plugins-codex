@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "scalepilot": {
-      "type": "http",
-      "url": "https://scalepilothq.app/mcp"
-    }
-  }
-}

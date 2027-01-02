@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "databricks-genie": {
-      "type": "http",
-      "url": "https://${DATABRICKS_HOST}/ai-gateway/mcp-services/system.ai.genie_one_mcp",
-      "enabled": false
-    }
-  }
-}

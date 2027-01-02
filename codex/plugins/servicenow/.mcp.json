@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "servicenow": {
-      "type": "http",
-      "url": "https://${SERVICENOW_HOST}/sncapps/mcp-server/mcp/${SERVICENOW_MCP_SERVER}",
-      "enabled": false
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "jupiter": {
-      "type": "http",
-      "url": "https://connect.jupiter.co/mcp"
-    }
-  }
-}

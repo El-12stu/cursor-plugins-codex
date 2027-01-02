@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "employment-fyi": {
-      "type": "http",
-      "url": "https://employment.fyi/mcp"
-    }
-  }
-}

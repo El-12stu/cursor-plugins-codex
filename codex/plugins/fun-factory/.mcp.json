@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "fun-factory": {
-      "type": "http",
-      "url": "https://funfactorykids.com/mcp"
-    }
-  }
-}

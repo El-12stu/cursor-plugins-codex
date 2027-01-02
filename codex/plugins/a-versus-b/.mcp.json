@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "a-versus-b": {
-      "type": "http",
-      "url": "https://www.aversusb.net/api/mcp"
-    }
-  }
-}

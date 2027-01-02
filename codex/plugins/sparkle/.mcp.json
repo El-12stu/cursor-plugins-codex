@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "sparkle": {
-      "type": "http",
-      "url": "https://biz.s-parkle.co.jp/mcp"
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "jinu": {
-      "type": "http",
-      "url": "https://www.jinu.app/api/mcp/member"
-    }
-  }
-}

@@ -1,19 +1,19 @@
 {
-  "name": "cursor-plugins-codex",
+  "name": "pstack-for-codex",
   "version": "0.1.0",
   "private": true,
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "generate:codex": "node scripts/generate-codex-marketplace.mjs",
-    "check:generated": "node scripts/generate-codex-marketplace.mjs --check",
+    "generate:pstack": "node scripts/generate-pstack-codex.mjs",
+    "check:generated": "node scripts/generate-pstack-codex.mjs --check",
     "test": "node --test scripts/test/*.mjs",
     "test:pstack": "node scripts/test-pstack.mjs",
     "test:pstack-codex": "node --test codex/plugins/pstack/automations/benny/scripts/ledger.test.mjs codex/plugins/pstack/skills/*/scripts/*.test.mjs && node scripts/test-pstack-watch-pr.mjs",
-    "validate": "node scripts/validate-plugins.mjs",
-    "check:harness": "node scripts/generate-pstack-harness-trees.mjs --check",
-    "check": "npm run check:generated && npm test && npm run validate && npm run check:harness && npm run test:pstack-codex && npm run test:pstack"
+    "validate": "node scripts/validate-pstack.mjs",
+    "check:docs": "node scripts/check-pstack-docs.mjs",
+    "check": "npm run check:generated && npm test && npm run validate && npm run test:pstack-codex && npm run test:pstack && npm run check:docs"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

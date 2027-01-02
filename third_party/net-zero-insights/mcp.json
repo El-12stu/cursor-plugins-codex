@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "net-zero-insights": {
-      "type": "http",
-      "url": "https://api-new.netzeroinsights.com/mcp"
-    }
-  }
-}
