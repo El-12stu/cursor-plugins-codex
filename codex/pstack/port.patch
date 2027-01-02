@@ -5732,6 +5732,15 @@ index ee80722d6fdbb1e3c091c0c9f6f981636f61a264..b1b6ddb351974d9eb4a4625f592f71d6
  function sleepyJava(fakes: string) {
    const java = path.join(fakes, "java.mjs");
    const pidFile = path.join(fakes, "java.pid");
+@@ -447,7 +429,7 @@
+         return {
+           dir: path.join(corpus, "DieHard"),
+           ...fake,
+-          reached: () => fs.existsSync(fake.pidFile),
++          reached: () => fs.existsSync(fake.pidFile) && read(fake.pidFile).length > 0,
+         };
+       });
+       await assertGone(Number(read(pidFile)));
 @@ -478,21 +460,28 @@ for (const signal of ["SIGINT", "SIGTERM"] satisfies NodeJS.Signals[]) {
    );
  

@@ -14,7 +14,7 @@
 | 项目 | 当前状态 |
 | --- | --- |
 | Cursor 官方 PStack | `0.15.51` |
-| Codex 插件 | `0.15.51+codex.defc4895e1ba.3eaced832308` |
+| Codex 插件 | `0.15.51+codex.defc4895e1ba.5aeb9753ff7e` |
 | Skills | 上游 60 个，Codex 发行包 62 个 |
 | Playbooks | 22 个 |
 | 工程原则 | 24 个 |
