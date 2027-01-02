@@ -3,9 +3,10 @@
 把 Cursor 官方 PStack 的工程工作流带进 Codex，整理成一套可以直接安装和使用的原生插件。
 
 PStack 本体是由 [Lauren Tan（@poteto）](https://x.com/poteto) 开发的一个 cursor plugins 工具。她把自己做工程时反复使用的方法整理成了 [PStack](https://github.com/cursor/plugins/tree/main/pstack)：先由 `poteto-mode` 判断任务，再挑合适的 Playbook，调用专门的 Skill，并用工程原则把实现和验证串起来。
+
 ![Lauren Tan 对 PStack 的介绍，截图取自 Cursor 官方 PStack README](docs/architecture/pstack-origin.png)
 
-<sub>截图来源：[Cursor 官方 PStack README](https://github.com/cursor/plugins/tree/main/pstack)</sub>
+<sub>截图来源：[Lauren Tan 对 PStack 的介绍](https://github.com/cursor/plugins/tree/main/pstack)</sub>
 
 在 X(Twitter）上受这套方法和 ScriptedAIChemy 启发，我们把 PStack 接到了 Codex, 并支持上游更新经验证后自动同步。保留它的工作流程、Playbooks 和工程原则，再把 Cursor 专属的运行约定改成 Codex 的插件、Skill 和 subagent 用法。
 
